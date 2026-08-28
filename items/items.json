@@ -1,0 +1,126 @@
+{
+  "schema": "loadbearing/items/1",
+  "note": "Hand written arithmetic word problems. Each one contains at least one numeric quantity that a correct solution never uses, which is what makes an inert control arm possible.",
+  "items": [
+    {
+      "id": "bakery",
+      "answer": "89",
+      "question": "A bakery has 14 trays. Each tray holds 9 muffins. The baker sells 37 muffins in the morning, and the shop employs 6 people. How many muffins are left?",
+      "reference": "14*9-37"
+    },
+    {
+      "id": "library",
+      "answer": "177",
+      "question": "A library has 8 shelves. Each shelf holds 24 books. Fifteen books are damaged and removed. The library is open 6 days a week. How many books remain on the shelves?",
+      "reference": "8*24-15"
+    },
+    {
+      "id": "garden",
+      "answer": "405",
+      "question": "A garden has 12 rows with 7 tomato plants in each row. Three of the plants died before producing anything. Every surviving plant produced 5 tomatoes. The garden fence is 40 metres long. How many tomatoes were produced?",
+      "reference": "(12*7-3)*5"
+    },
+    {
+      "id": "schooltrip",
+      "answer": "157",
+      "question": "Four buses each have 45 seats. On the day of the trip 23 seats are empty. Each student paid 12 dollars for the trip. How many students went on the trip?",
+      "reference": "4*45-23"
+    },
+    {
+      "id": "warehouse",
+      "answer": "432",
+      "question": "A warehouse holds 6 pallets. Each pallet carries 18 boxes. Each box weighs 4 kilograms. The forklift can lift 500 kilograms at a time. What is the total weight of the boxes in kilograms?",
+      "reference": "6*18*4"
+    },
+    {
+      "id": "cafe",
+      "answer": "309",
+      "question": "A cafe sells coffee at 3 dollars a cup. It sold 64 cups on Monday and 39 cups on Tuesday. The cafe has 22 chairs. How many dollars did it take in from coffee over the two days?",
+      "reference": "(64+39)*3"
+    },
+    {
+      "id": "printer",
+      "answer": "990",
+      "question": "Three printers each print 22 pages per minute. They all run for 15 minutes. Each paper tray holds 250 sheets. How many pages are printed in total?",
+      "reference": "3*22*15"
+    },
+    {
+      "id": "hike",
+      "answer": "22",
+      "question": "A hiker walks at 4 kilometres per hour for 3 hours, then at 5 kilometres per hour for 2 hours. The backpack weighs 9 kilograms. How many kilometres did the hiker walk?",
+      "reference": "4*3+5*2"
+    },
+    {
+      "id": "paint",
+      "answer": "19",
+      "question": "A painter buys 5 cans of paint holding 6 litres each. The job uses 11 litres. Each can cost 18 dollars. How many litres of paint are left?",
+      "reference": "5*6-11"
+    },
+    {
+      "id": "tickets",
+      "answer": "517",
+      "question": "A theatre printed 130 tickets. It sold 45 adult tickets at 9 dollars each and 28 child tickets at 4 dollars each. The venue seats 200 people. How many dollars did the theatre take in?",
+      "reference": "45*9+28*4"
+    },
+    {
+      "id": "orchard",
+      "answer": "248",
+      "question": "An orchard has 9 trees. Each tree bore 34 apples. Fifty eight of the apples were rotten and thrown away. The orchard covers 3 acres. How many good apples are there?",
+      "reference": "9*34-58"
+    },
+    {
+      "id": "factory",
+      "answer": "626",
+      "question": "A factory runs 7 machines. Each machine makes 12 units per hour and runs for 8 hours. Across the whole day 46 units came out defective and were scrapped. The factory has 3 shifts. How many good units were made?",
+      "reference": "7*12*8-46"
+    },
+    {
+      "id": "aquarium",
+      "answer": "89",
+      "question": "A shop has 4 tanks with 27 fish in each. It sells 19 fish. Each tank holds 50 litres of water. How many fish are left?",
+      "reference": "4*27-19"
+    },
+    {
+      "id": "pencils",
+      "answer": "18",
+      "question": "A class has 26 students and each student needs 3 pencils. The teacher already has 5 boxes of 12 pencils. The classroom has 4 windows. How many more pencils does the teacher need to buy?",
+      "reference": "26*3-5*12"
+    },
+    {
+      "id": "train",
+      "answer": "217",
+      "question": "A train has 6 carriages with 48 seats each. Seventy one passengers board. The journey takes 3 hours. How many seats are still free?",
+      "reference": "6*48-71"
+    },
+    {
+      "id": "carpet",
+      "answer": "154",
+      "question": "A room is 14 metres long and 11 metres wide. Carpet costs 8 dollars per square metre and the ceiling is 3 metres high. How many square metres of carpet are needed?",
+      "reference": "14*11"
+    },
+    {
+      "id": "juice",
+      "answer": "37",
+      "question": "A stall started with 200 bottles of juice. It sold 96 bottles on Saturday and 67 on Sunday. Each bottle sells for 2 dollars. How many bottles are left?",
+      "reference": "200-96-67"
+    },
+    {
+      "id": "fence",
+      "answer": "96",
+      "question": "A field is 30 metres long and 18 metres wide. A fence runs all the way around it. Each fence panel is 2 metres long and costs 15 dollars. How many metres of fence are needed?",
+      "reference": "2*(30+18)"
+    },
+    {
+      "id": "beads",
+      "answer": "24",
+      "question": "A jeweller has 336 beads. Each bracelet uses 14 beads. The workshop is open 9 hours a day. How many complete bracelets can be made?",
+      "reference": "336/14"
+    },
+    {
+      "id": "coins",
+      "answer": "1795",
+      "question": "A jar holds 47 quarters, 62 dimes and 15 nickels. A quarter is worth 25 cents, a dime is worth 10 cents and the jar itself cost 4 dollars. How many cents are the quarters and dimes worth together?",
+      "reference": "47*25+62*10"
+    }
+  ]
+}

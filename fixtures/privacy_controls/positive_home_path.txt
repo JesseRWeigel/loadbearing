@@ -1,0 +1,5 @@
+# EXPECT home directory path
+A pasted verify transcript with an absolute path in it is both private and
+unportable, and it is the most common way a real username reaches a public repo.
+
+  running from /home/someuser/Projects/loadbearing

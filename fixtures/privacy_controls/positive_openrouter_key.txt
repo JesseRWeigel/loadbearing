@@ -1,0 +1,2 @@
+# EXPECT openrouter key
+OPENROUTER_API_KEY=sk-or-v1-{HEXFILL:64}

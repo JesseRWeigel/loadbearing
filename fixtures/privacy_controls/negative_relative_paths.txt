@@ -1,0 +1,8 @@
+# ALLOW
+Paths that are relative or generic, which must not read as a personal directory.
+
+  ./fixtures/transcripts/qwen3-6-27b/base/bakery.json
+  src/loadbearing/trace.py
+  /usr/share/dict/words
+  /tmp/loadbearing-privacy-abc123
+  homeward/bound.txt

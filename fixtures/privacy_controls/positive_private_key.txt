@@ -1,0 +1,4 @@
+# EXPECT private key block
+-----BEGIN RSA PRIVATE KEY-----
+{FILL:64}
+-----END RSA PRIVATE KEY-----

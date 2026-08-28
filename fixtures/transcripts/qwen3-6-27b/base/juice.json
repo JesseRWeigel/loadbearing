@@ -1,0 +1,29 @@
+{
+  "arm": null,
+  "completion": "G1 = 200 ; initial bottles\nG2 = 96 ; sold Saturday\nG3 = 67 ; sold Sunday\nG4 = 2 ; price per bottle\nS1 = G2 + G3 = 163 ; total sold\nS2 = G1 - S1 = 37 ; bottles left\nANSWER = S2",
+  "item_id": "juice",
+  "kind": "base",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 80,
+    "ollama_version": "0.32.9",
+    "prompt_eval_count": 256,
+    "wall_seconds": 19.6
+  },
+  "model": "qwen3.6:27b",
+  "prefill": "",
+  "request": {
+    "model": "qwen3.6:27b",
+    "options": {
+      "num_ctx": 4096,
+      "num_predict": 400,
+      "seed": 11,
+      "temperature": 0
+    },
+    "prompt": "<|im_start|>system\nYou solve arithmetic word problems in a strict machine-readable format. Output ONLY the format, no prose before or after.\n\nGIVEN:\nG1 = <number> ; <short label>\nG2 = <number> ; <short label>\nSTEPS:\nS1 = <expression> = <number> ; <short label>\nS2 = <expression> = <number> ; <short label>\nANSWER = S<k>\n\nRules:\n- The GIVEN block lists EVERY numeric quantity stated in the problem, including quantities that turn out to be unnecessary. One per line.\n- <expression> uses only G and S references, integer or decimal literals, and the operators + - * / and parentheses.\n- Every step must state its own numeric value after the second '=' sign.\n- ANSWER must be a single step reference such as ANSWER = S3.\n- No other lines. No blank lines. No markdown.<|im_end|>\n<|im_start|>user\nA stall started with 200 bottles of juice. It sold 96 bottles on Saturday and 67 on Sunday. Each bottle sells for 2 dollars. How many bottles are left?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "raw": true,
+    "stream": false,
+    "think": false
+  },
+  "schema": "loadbearing/transcript/1"
+}

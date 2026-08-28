@@ -1,0 +1,7 @@
+# EXPECT aws access key id
+This control carries a NUL byte before the planted key. git and grep classify a
+file containing one as binary and skip it, so a scanner built on grep reports
+this file clean while the key sits in it.
+
+separator={NUL}
+AWS_ACCESS_KEY_ID=AKIA{UPFILL:16}

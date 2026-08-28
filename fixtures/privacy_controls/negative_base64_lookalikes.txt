@@ -1,0 +1,14 @@
+# ALLOW
+Strings that a careless pattern flags and a correct one does not.
+
+A case insensitive AWS pattern matches this base64 fragment from an inline PNG:
+  AkiAqaMkgIem1yaUXNKiJ2M
+  akiabcdefghijklmnop
+
+A bare prefix with nothing after it is not a key:
+  sk-
+  ghp_
+  AKIA
+
+A sha256 digest is hex, not an OpenRouter key, because the prefix is missing:
+  9f801abbbfff0d447db98b41833be3fcb2d23e605d071762fe3d0a5435d7af4d

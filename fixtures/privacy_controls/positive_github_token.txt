@@ -1,0 +1,6 @@
+# EXPECT github token
+Planted credential shaped string. The template stays incomplete on disk so that
+no real looking key ever enters git history, and the expander fills it in a
+temporary directory at scan time.
+
+GITHUB_TOKEN=ghp_{FILL:36}
