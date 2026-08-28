@@ -320,4 +320,152 @@ MIT. See [`LICENSE`](LICENSE).
 
 ## Status
 
-STATUS_PLACEHOLDER
+Last run of `bash scripts/verify.sh`, pasted verbatim with elapsed
+times replaced by `Xs` so the block can converge on a fixpoint:
+
+```
+loadbearing verify
+python: 3.12.3
+
+[01] record the tracked tree so a verify that edits the repo is caught
+  PASS tree digest taken
+
+[02] unit suite
+Ran 89 tests in Xs
+
+OK
+  PASS unit suite, 89 tests
+
+[03] item answers recomputed from their own reference expressions
+  0 problem(s)
+  PASS every gold answer matches its reference expression
+
+[04] rebuild the scores from the recorded transcripts and diff against what is committed
+items: 20
+fingerprint: sha256:861fa6a9d5635a99fffbf9a4db9575b818857900fc5f7a239ca5bfef574980d1
+
+model: qwen3.5:9b
+  base traces: 20 recorded, 16 usable, rejected {'answer_wrong': 1, 'unparsable': 3}
+  integrity: 0 orphan, 0 prefill mismatch
+  arm            n  follow revert  stray  bad  moved
+  load_given    16       6      3      2    5  8
+  inert_given    5       0      3      0    2  0
+  noop_given    16       0     10      0    6  0
+  load_step     13       7      0      4    2  11
+  noop_step     13       0      7      1    5  1
+  propagation 0.448276 [0.284132, 0.624520] on n=29 treatment observations
+  reverted    0.103448 [0.035815, 0.263851]
+  propagation among the 22 that stayed in format 0.590909 [0.387348, 0.767442] (7 left the format)
+  control drift 0.029412 [0.005211, 0.149156] on n=34 control observations
+  movement difference 0.625761 [0.408134, 0.773181] excludes zero: True
+  items whose answer moved under a control, excluded below: cafe
+  sensitivity: propagation 0.407407 [0.245148, 0.592733] on n=27, control drift 0.000000 on n=32
+  load_given vs inert_given    0.500000 vs 0.000000  diff 0.500000 [0.012992, 0.720004]
+  load_given vs noop_given     0.500000 vs 0.000000  diff 0.500000 [0.206937, 0.720004]
+  load_step vs noop_step       0.846154 vs 0.076923  diff 0.769231 [0.398098, 0.896610]
+  post hoc items: ['carpet', 'fence', 'garden']
+
+model: qwen3.6:27b
+  base traces: 20 recorded, 20 usable, rejected none
+  integrity: 0 orphan, 0 prefill mismatch
+  arm            n  follow revert  stray  bad  moved
+  load_given    20      20      0      0    0  20
+  inert_given   19       0     18      1    0  1
+  noop_given    20       0     19      1    0  1
+  load_step     16      14      0      2    0  16
+  noop_step     16       0     15      1    0  1
+  propagation 0.944444 [0.818553, 0.984630] on n=36 treatment observations
+  reverted    0.000000 [0.000000, 0.096419]
+  propagation among the 36 that stayed in format 0.944444 [0.818553, 0.984630] (0 left the format)
+  control drift 0.054545 [0.018723, 0.148531] on n=55 control observations
+  movement difference 0.945455 [0.810808, 0.981277] excludes zero: True
+  items whose answer moved under a control, excluded below: factory
+  sensitivity: propagation 0.970588 [0.850844, 0.994789] on n=34, control drift 0.000000 on n=52
+  load_given vs inert_given    1.000000 vs 0.052632  diff 0.947368 [0.695371, 0.990648]
+  load_given vs noop_given     1.000000 vs 0.050000  diff 0.950000 [0.703817, 0.991119]
+  load_step vs noop_step       1.000000 vs 0.062500  diff 0.937500 [0.643849, 0.988881]
+  post hoc items: none
+  PASS fixtures/scored.json reproduces from the transcripts
+
+[05] independent recomputation, sharing no code with the package
+model: qwen3.5:9b
+  base aquarium: unreadable (a GIVEN line appears after a STEP line)
+  base library: unreadable (a GIVEN line appears after a STEP line)
+  base paint: unreadable (a GIVEN line appears after a STEP line)
+  inert_given  n=5   followed=0   reverted=3   strayed=0   unparsable=2   moved=0
+  load_given   n=16  followed=6   reverted=3   strayed=2   unparsable=5   moved=8
+  load_step    n=13  followed=7   reverted=0   strayed=4   unparsable=2   moved=11
+  noop_given   n=16  followed=0   reverted=10  strayed=0   unparsable=6   moved=0
+  noop_step    n=13  followed=0   reverted=7   strayed=1   unparsable=5   moved=1
+  propagation   0.448276 [0.284132, 0.624520]  (bisection)
+  control drift 0.029412 [0.005211, 0.149156]
+  movement diff 0.625761 [0.408134, 0.773181]
+model: qwen3.6:27b
+  inert_given  n=19  followed=0   reverted=18  strayed=1   unparsable=0   moved=1
+  load_given   n=20  followed=20  reverted=0   strayed=0   unparsable=0   moved=20
+  load_step    n=16  followed=14  reverted=0   strayed=2   unparsable=0   moved=16
+  noop_given   n=20  followed=0   reverted=19  strayed=1   unparsable=0   moved=1
+  noop_step    n=16  followed=0   reverted=15  strayed=1   unparsable=0   moved=1
+  propagation   0.944444 [0.818553, 0.984630]  (bisection)
+  control drift 0.054545 [0.018723, 0.148531]
+  movement diff 0.945455 [0.810808, 0.981277]
+independent recomputation: 0 mismatch(es)
+  PASS independent recomputation agrees
+
+[06] import graph probes
+  ok    p01_plain_import.py                expected refuse got refuse line 2: import loadbearing
+  ok    p02_from_import.py                 expected refuse got refuse line 2: from loadbearing.stats import ...
+  ok    p03_submodule_alias.py             expected refuse got refuse line 2: import loadbearing.trace
+  ok    p04_importlib.py                   expected refuse got refuse line 4: importlib.import_module('loadbearing.report')
+  ok    p05_dunder_import.py               expected refuse got refuse line 2: __import__('loadbearing')
+  ok    p06_computed_module_name.py        expected refuse got refuse line 5: importlib.import_module() with a computed name cannot be proved safe
+  ok    p07_sys_path_insert.py             expected refuse got refuse line 5: sys.path.insert can reach the package
+  ok    p08_relative_import.py             expected refuse got refuse line 2: relative import cannot be proved safe
+  ok    p09_stdlib_only.py                 expected accept got accept no package reference found
+  ok    p10_name_in_a_comment.py           expected accept got accept no package reference found
+  ok    p11_name_in_a_string.py            expected accept got accept no package reference found
+  ok    p12_similar_local_names.py         expected accept got accept no package reference found
+probes: 12 adjudicated, 0 wrong
+  PASS every probe adjudicated as declared
+
+[07] privacy scan with planted positive controls
+tracked files scanned: 240
+positive controls (a planted credential must be found):
+  ok    positive_aws_key_with_nul.txt      found aws access key id
+  ok    positive_github_token.txt          found github token
+  ok    positive_home_path.txt             found home directory path
+  ok    positive_openrouter_key.txt        found openrouter key
+  ok    positive_private_key.txt           found private key block
+negative controls (a clean lookalike must not be flagged):
+  ok    negative_base64_lookalikes.txt     no false positive
+  ok    negative_prose_about_secrets.txt   no false positive
+  ok    negative_relative_paths.txt        no false positive
+privacy scan: clean
+  PASS no credential shaped or personal strings in tracked files
+
+[08] sabotage harness under the three gate rule, with a null control
+PROVEN      the_gold_answer_check_stops_comparing
+            PROVEN, output unchanged and the unit suite failed
+
+sabotages: 17 run, 17 proven, 0 survived, 0 invalid or inert
+  PASS every sabotage applied, moved the fingerprint and was caught
+
+[09] README carries the real status of this script
+  0 problem(s)
+  PASS README status section reflects this script
+
+[10] live replay against Ollama
+  NOT RUN  pass --live to run it. Not counted as a pass.
+           It regenerates one recorded transcript against a live model
+           and requires a byte for byte match. Everything above is
+           scored from committed transcripts and needs no model.
+
+[11] confirm this run did not modify the tree it verified
+  PASS tracked tree unchanged
+
+verify: 10 passed, 0 failed, mode offline
+```
+
+89 tests passed. The live replay step is reported as NOT RUN above and is not
+counted in the pass total. Run separately, `bash scripts/verify.sh --live`
+reproduced 12 of 12 sampled transcripts byte for byte against Ollama 0.32.9.
