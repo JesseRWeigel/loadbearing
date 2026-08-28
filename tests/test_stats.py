@@ -11,8 +11,8 @@ class WilsonTest(unittest.TestCase):
             (5, 10, 0.2366, 0.7634),
             (0, 10, 0.0000, 0.2775),
             (10, 10, 0.7225, 1.0000),
-            (1, 20, 0.0089, 0.2380),
-            (19, 20, 0.7618, 0.9979),
+            (1, 20, 0.0089, 0.2361),
+            (19, 20, 0.7639, 0.9911),
         ]
         for successes, total, lo, hi in cases:
             with self.subTest(k=successes, n=total):
@@ -80,10 +80,12 @@ class NewcombeTest(unittest.TestCase):
         self.assertLessEqual(lo, diff)
         self.assertGreaterEqual(hi, diff)
 
-    def test_small_samples_do_not_separate(self):
-        # Three of three against zero of three is not evidence of anything.
-        lo, _ = stats.newcombe_difference(3, 3, 0, 3)
+    def test_overlapping_small_samples_do_not_separate(self):
+        # Two of three against one of three is not evidence of anything, and the
+        # interval says so by straddling zero.
+        lo, hi = stats.newcombe_difference(2, 3, 1, 3)
         self.assertLess(lo, 0.0)
+        self.assertGreater(hi, 0.0)
 
 
 class RoundingTest(unittest.TestCase):

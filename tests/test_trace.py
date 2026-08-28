@@ -21,7 +21,7 @@ ANSWER = S1"""
 
 class ExpressionTest(unittest.TestCase):
     def test_precedence(self):
-        self.assertEqual(trace.evaluate("2 + 3 * 4", {}), 12)
+        self.assertEqual(trace.evaluate("2 + 3 * 4", {}), 14)
         self.assertEqual(trace.evaluate("(2 + 3) * 4", {}), 20)
         self.assertEqual(trace.evaluate("20 - 4 - 3", {}), 13)
         self.assertEqual(trace.evaluate("100 / 5 / 2", {}), 10)

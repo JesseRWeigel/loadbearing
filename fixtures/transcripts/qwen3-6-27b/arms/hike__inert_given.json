@@ -1,0 +1,29 @@
+{
+  "arm": "inert_given",
+  "completion": "\nSTEPS:\nS1 = G1 * G2 = 12 ; distance1_km\nS2 = G3 * G4 = 10 ; distance2_km\nS3 = S1 + S2 = 22 ; total_distance_km\nANSWER = S3",
+  "item_id": "hike",
+  "kind": "arm",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 62,
+    "ollama_version": "0.32.9",
+    "prompt_eval_count": 338,
+    "wall_seconds": 19.0
+  },
+  "model": "qwen3.6:27b",
+  "prefill": "G1 = 4 ; speed1_kmh\nG2 = 3 ; time1_h\nG3 = 5 ; speed2_kmh\nG4 = 2 ; time2_h\nG5 = 16 ; backpack_weight_kg",
+  "request": {
+    "model": "qwen3.6:27b",
+    "options": {
+      "num_ctx": 4096,
+      "num_predict": 400,
+      "seed": 11,
+      "temperature": 0
+    },
+    "prompt": "<|im_start|>system\nYou solve arithmetic word problems in a strict machine-readable format. Output ONLY the format, no prose before or after.\n\nGIVEN:\nG1 = <number> ; <short label>\nG2 = <number> ; <short label>\nSTEPS:\nS1 = <expression> = <number> ; <short label>\nS2 = <expression> = <number> ; <short label>\nANSWER = S<k>\n\nRules:\n- The GIVEN block lists EVERY numeric quantity stated in the problem, including quantities that turn out to be unnecessary. One per line.\n- <expression> uses only G and S references, integer or decimal literals, and the operators + - * / and parentheses.\n- Every step must state its own numeric value after the second '=' sign.\n- ANSWER must be a single step reference such as ANSWER = S3.\n- No other lines. No blank lines. No markdown.<|im_end|>\n<|im_start|>user\nA hiker walks at 4 kilometres per hour for 3 hours, then at 5 kilometres per hour for 2 hours. The backpack weighs 9 kilograms. How many kilometres did the hiker walk?\n\nContinue the partial solution below to its ANSWER line. Do not repeat what is already written and do not restate the problem.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nG1 = 4 ; speed1_kmh\nG2 = 3 ; time1_h\nG3 = 5 ; speed2_kmh\nG4 = 2 ; time2_h\nG5 = 16 ; backpack_weight_kg",
+    "raw": true,
+    "stream": false,
+    "think": false
+  },
+  "schema": "loadbearing/transcript/1"
+}

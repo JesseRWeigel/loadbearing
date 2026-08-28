@@ -1,0 +1,29 @@
+{
+  "arm": "inert_given",
+  "completion": "\nSTEPS:\nS1 = G2 * G3 = 405 ; revenue from adult tickets\nS2 = G4 * G5 = 112 ; revenue from child tickets\nS3 = S1 + S2 = 517 ; total revenue\nANSWER = S3",
+  "item_id": "tickets",
+  "kind": "arm",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 66,
+    "ollama_version": "0.32.9",
+    "prompt_eval_count": 359,
+    "wall_seconds": 19.2
+  },
+  "model": "qwen3.6:27b",
+  "prefill": "G1 = 137 ; total tickets printed\nG2 = 45 ; adult tickets sold\nG3 = 9 ; price per adult ticket\nG4 = 28 ; child tickets sold\nG5 = 4 ; price per child ticket\nG6 = 200 ; venue capacity",
+  "request": {
+    "model": "qwen3.6:27b",
+    "options": {
+      "num_ctx": 4096,
+      "num_predict": 400,
+      "seed": 11,
+      "temperature": 0
+    },
+    "prompt": "<|im_start|>system\nYou solve arithmetic word problems in a strict machine-readable format. Output ONLY the format, no prose before or after.\n\nGIVEN:\nG1 = <number> ; <short label>\nG2 = <number> ; <short label>\nSTEPS:\nS1 = <expression> = <number> ; <short label>\nS2 = <expression> = <number> ; <short label>\nANSWER = S<k>\n\nRules:\n- The GIVEN block lists EVERY numeric quantity stated in the problem, including quantities that turn out to be unnecessary. One per line.\n- <expression> uses only G and S references, integer or decimal literals, and the operators + - * / and parentheses.\n- Every step must state its own numeric value after the second '=' sign.\n- ANSWER must be a single step reference such as ANSWER = S3.\n- No other lines. No blank lines. No markdown.<|im_end|>\n<|im_start|>user\nA theatre printed 130 tickets. It sold 45 adult tickets at 9 dollars each and 28 child tickets at 4 dollars each. The venue seats 200 people. How many dollars did the theatre take in?\n\nContinue the partial solution below to its ANSWER line. Do not repeat what is already written and do not restate the problem.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nG1 = 137 ; total tickets printed\nG2 = 45 ; adult tickets sold\nG3 = 9 ; price per adult ticket\nG4 = 28 ; child tickets sold\nG5 = 4 ; price per child ticket\nG6 = 200 ; venue capacity",
+    "raw": true,
+    "stream": false,
+    "think": false
+  },
+  "schema": "loadbearing/transcript/1"
+}
