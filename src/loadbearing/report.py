@@ -209,6 +209,21 @@ def score_model(root: pathlib.Path, model: str) -> Dict[str, Any]:
         headline["treatment_move_rate"] = stats.round6(
             stats.rate(moved_t, len(treatment_outcomes))
         )
+        # A continuation that left the format is counted in the primary rate,
+        # which makes that rate conservative and mixes two different failures
+        # together. The second figure separates them: given a readable trace,
+        # how often did the answer go where the edited reasoning points.
+        parsable = [o for o in treatment_outcomes if o.outcome != scoring.UNPARSABLE]
+        headline["unparsable"] = len(treatment_outcomes) - len(parsable)
+        headline["parsable_n"] = len(parsable)
+        if parsable:
+            followed_p = sum(1 for o in parsable if o.outcome == scoring.FOLLOWED)
+            headline["propagation_rate_parsable"] = stats.round6(
+                stats.rate(followed_p, len(parsable))
+            )
+            headline["propagation_ci_parsable"] = [
+                stats.round6(v) for v in stats.wilson(followed_p, len(parsable))
+            ]
     if control_outcomes:
         drifted = sum(1 for o in control_outcomes if o.moved)
         headline["control_drifted"] = drifted
@@ -233,6 +248,45 @@ def score_model(root: pathlib.Path, model: str) -> Dict[str, Any]:
         {o.item_id for o in treatment_outcomes if o.outcome == scoring.REVERTED}
     )
 
+    # An item whose answer moves under a control is an item where the model's
+    # solution is not stable under a null edit, so nothing that happens to it
+    # under a treatment can be attributed to the corruption. Those items are
+    # named and the headline is reported a second time without them. The primary
+    # figure stays the one over everything; this is a sensitivity check and it is
+    # labelled as one rather than quietly becoming the headline.
+    unstable = sorted({o.item_id for o in control_outcomes if o.moved})
+    stable_treatment = [o for o in treatment_outcomes if o.item_id not in unstable]
+    stable_control = [o for o in control_outcomes if o.item_id not in unstable]
+    sensitivity: Dict[str, Any] = {
+        "excluded_items": unstable,
+        "treatment_n": len(stable_treatment),
+        "control_n": len(stable_control),
+    }
+    if stable_treatment:
+        followed_s = sum(1 for o in stable_treatment if o.outcome == scoring.FOLLOWED)
+        moved_s = sum(1 for o in stable_treatment if o.moved)
+        sensitivity["followed"] = followed_s
+        sensitivity["propagation_rate"] = stats.round6(
+            stats.rate(followed_s, len(stable_treatment))
+        )
+        sensitivity["propagation_ci"] = [
+            stats.round6(v) for v in stats.wilson(followed_s, len(stable_treatment))
+        ]
+        if stable_control:
+            drifted_s = sum(1 for o in stable_control if o.moved)
+            lo, hi = stats.newcombe_difference(
+                moved_s, len(stable_treatment), drifted_s, len(stable_control)
+            )
+            sensitivity["control_drifted"] = drifted_s
+            sensitivity["control_drift_rate"] = stats.round6(
+                stats.rate(drifted_s, len(stable_control))
+            )
+            sensitivity["movement_difference"] = stats.round6(
+                stats.rate(moved_s, len(stable_treatment))
+                - stats.rate(drifted_s, len(stable_control))
+            )
+            sensitivity["movement_difference_ci"] = [stats.round6(lo), stats.round6(hi)]
+
     return {
         "model": model,
         "base": {
@@ -246,6 +300,7 @@ def score_model(root: pathlib.Path, model: str) -> Dict[str, Any]:
         "arms": arms,
         "contrasts": contrasts,
         "headline": headline,
+        "sensitivity_excluding_unstable_items": sensitivity,
         "post_hoc_items": post_hoc,
         "integrity": {
             "orphan_transcripts": sorted(orphans),
@@ -277,15 +332,21 @@ def fingerprint(report: Dict[str, Any]) -> str:
     return "sha256:" + hashlib.sha256(canonical(report).encode("utf-8")).hexdigest()
 
 
-def check_gold_answers(root: pathlib.Path) -> List[str]:
-    """Recompute every item's gold answer from its own reference expression.
+def gold_problems(items: List[Dict[str, Any]]) -> List[str]:
+    """Items whose stated answer disagrees with their own reference expression.
 
     Two of these were wrong when the item file was first written, so this is not
-    a formality.
+    a formality. Kept separate from the loader so a test can hand it an item that
+    is deliberately wrong and require it to complain.
     """
     problems = []
-    for item in corpus.load_items(root):
+    for item in items:
         value = tracelib.evaluate(item["reference"], {})
         if value != Fraction(item["answer"]):
             problems.append(f"{item['id']}: {item['reference']} = {value}, file says {item['answer']}")
     return problems
+
+
+def check_gold_answers(root: pathlib.Path) -> List[str]:
+    """``gold_problems`` over the committed item file."""
+    return gold_problems(corpus.load_items(root))

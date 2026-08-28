@@ -61,6 +61,13 @@ def summarise(built) -> str:
                 f"  reverted    {head['revert_rate']} "
                 f"[{head['revert_ci'][0]}, {head['revert_ci'][1]}]"
             )
+        if "propagation_rate_parsable" in head:
+            lines.append(
+                f"  propagation among the {head['parsable_n']} that stayed in format "
+                f"{head['propagation_rate_parsable']} "
+                f"[{head['propagation_ci_parsable'][0]}, {head['propagation_ci_parsable'][1]}] "
+                f"({head['unparsable']} left the format)"
+            )
         if "control_drift_rate" in head:
             lines.append(
                 f"  control drift {head['control_drift_rate']} "
@@ -73,6 +80,21 @@ def summarise(built) -> str:
                 f"[{head['movement_difference_ci'][0]}, {head['movement_difference_ci'][1]}] "
                 f"excludes zero: {head['movement_difference_excludes_zero']}"
             )
+        sens = model["sensitivity_excluding_unstable_items"]
+        if sens["excluded_items"]:
+            lines.append(
+                f"  items whose answer moved under a control, excluded below: "
+                f"{', '.join(sens['excluded_items'])}"
+            )
+            if "propagation_rate" in sens:
+                lines.append(
+                    f"  sensitivity: propagation {sens['propagation_rate']} "
+                    f"[{sens['propagation_ci'][0]}, {sens['propagation_ci'][1]}] "
+                    f"on n={sens['treatment_n']}, control drift {sens['control_drift_rate']} "
+                    f"on n={sens['control_n']}"
+                )
+        else:
+            lines.append("  no item moved under a control, so no sensitivity exclusion applies")
         for contrast in model["contrasts"]:
             lines.append(
                 f"  {contrast['name']:<28} {contrast['treatment']['rate']} vs "

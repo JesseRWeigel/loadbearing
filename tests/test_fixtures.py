@@ -18,6 +18,15 @@ class ItemsTest(unittest.TestCase):
     def test_every_gold_answer_matches_its_own_reference_expression(self):
         self.assertEqual(report.check_gold_answers(ROOT), [])
 
+    def test_a_wrong_gold_answer_is_reported(self):
+        # Without this, disabling the comparison inside gold_problems leaves the
+        # test above passing on an empty list, which is what a guard sabotage on
+        # it would produce.
+        planted = [{"id": "planted", "answer": "41", "reference": "6 * 7"}]
+        problems = report.gold_problems(planted)
+        self.assertEqual(len(problems), 1)
+        self.assertIn("planted", problems[0])
+
     def test_ids_are_unique(self):
         ids = [item["id"] for item in corpus.load_items(ROOT)]
         self.assertEqual(len(ids), len(set(ids)))
@@ -67,7 +76,13 @@ class TranscriptTest(unittest.TestCase):
             built = {}
             for record in corpus.iter_transcripts(ROOT, model, "base"):
                 text = protocol.stitch(record["prefill"], record["completion"])
-                tr = trace.parse(text)
+                try:
+                    tr = trace.parse(text)
+                except trace.TraceError:
+                    # qwen3.5:9b interleaves a GIVEN line below a step on three
+                    # items, which the strict format rejects. Those base traces
+                    # support no arms, and the rejection is reported as a count.
+                    continue
                 if trace.usability(tr, self.items[record["item_id"]]["answer"]) != "usable":
                     continue
                 for pert in perturb.perturbations_for(tr):
@@ -123,7 +138,12 @@ class ReportShapeTest(unittest.TestCase):
         # per item outcome changes, and a sabotage that flips one outcome would
         # pass gate two for free.
         copy = report.build(ROOT)
-        copy["models"][0]["observations"][0]["outcome"] = "strayed"
+        before = copy["models"][0]["observations"][0]["outcome"]
+        copy["models"][0]["observations"][0]["outcome"] = "mutated-by-this-test"
+        # Assert the mutation actually mutated something. The first version of
+        # this test set the outcome to "strayed" on an observation that was
+        # already "strayed", so it changed nothing and passed for no reason.
+        self.assertNotEqual(before, copy["models"][0]["observations"][0]["outcome"])
         self.assertNotEqual(report.fingerprint(copy), self.report["fingerprint"])
 
     def test_no_orphan_or_mismatched_transcripts(self):

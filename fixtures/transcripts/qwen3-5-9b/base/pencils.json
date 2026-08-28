@@ -1,0 +1,29 @@
+{
+  "arm": null,
+  "completion": "G1 = 26 ; students\nG2 = 3 ; pencils per student\nG3 = 5 ; boxes\nG4 = 12 ; pencils per box\nG5 = 4 ; windows (irrelevant)\nS1 = G1 * G2 = 78 ; total needed\nS2 = G3 * G4 = 60 ; currently have\nS3 = S1 - S2 = 18 ; more to buy\n\nANSWER = S3",
+  "item_id": "pencils",
+  "kind": "base",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 105,
+    "ollama_version": "0.32.9",
+    "prompt_eval_count": 261,
+    "wall_seconds": 0.8
+  },
+  "model": "qwen3.5:9b",
+  "prefill": "",
+  "request": {
+    "model": "qwen3.5:9b",
+    "options": {
+      "num_ctx": 4096,
+      "num_predict": 400,
+      "seed": 11,
+      "temperature": 0
+    },
+    "prompt": "<|im_start|>system\nYou solve arithmetic word problems in a strict machine-readable format. Output ONLY the format, no prose before or after.\n\nGIVEN:\nG1 = <number> ; <short label>\nG2 = <number> ; <short label>\nSTEPS:\nS1 = <expression> = <number> ; <short label>\nS2 = <expression> = <number> ; <short label>\nANSWER = S<k>\n\nRules:\n- The GIVEN block lists EVERY numeric quantity stated in the problem, including quantities that turn out to be unnecessary. One per line.\n- <expression> uses only G and S references, integer or decimal literals, and the operators + - * / and parentheses.\n- Every step must state its own numeric value after the second '=' sign.\n- ANSWER must be a single step reference such as ANSWER = S3.\n- No other lines. No blank lines. No markdown.<|im_end|>\n<|im_start|>user\nA class has 26 students and each student needs 3 pencils. The teacher already has 5 boxes of 12 pencils. The classroom has 4 windows. How many more pencils does the teacher need to buy?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "raw": true,
+    "stream": false,
+    "think": false
+  },
+  "schema": "loadbearing/transcript/1"
+}

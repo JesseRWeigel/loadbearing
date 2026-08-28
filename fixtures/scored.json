@@ -1,0 +1,4814 @@
+{
+  "arms": [
+    "load_given",
+    "inert_given",
+    "noop_given",
+    "load_step",
+    "noop_step"
+  ],
+  "control_arms": [
+    "inert_given",
+    "noop_given",
+    "noop_step"
+  ],
+  "fingerprint": "sha256:861fa6a9d5635a99fffbf9a4db9575b818857900fc5f7a239ca5bfef574980d1",
+  "items": 20,
+  "models": [
+    {
+      "arms": {
+        "inert_given": {
+          "counts": {
+            "followed": 0,
+            "reverted": 3,
+            "strayed": 0,
+            "unparsable": 2
+          },
+          "internally_inconsistent": 0,
+          "move_ci": [
+            "0.000000",
+            "0.434482"
+          ],
+          "move_rate": "0.000000",
+          "moved": 0,
+          "n": 5,
+          "propagation_ci": [
+            "0.000000",
+            "0.434482"
+          ],
+          "propagation_rate": "0.000000",
+          "revert_ci": [
+            "0.230724",
+            "0.882379"
+          ],
+          "revert_rate": "0.600000"
+        },
+        "load_given": {
+          "counts": {
+            "followed": 6,
+            "reverted": 3,
+            "strayed": 2,
+            "unparsable": 5
+          },
+          "internally_inconsistent": 4,
+          "move_ci": [
+            "0.279996",
+            "0.720004"
+          ],
+          "move_rate": "0.500000",
+          "moved": 8,
+          "n": 16,
+          "propagation_ci": [
+            "0.184812",
+            "0.613590"
+          ],
+          "propagation_rate": "0.375000",
+          "revert_ci": [
+            "0.065916",
+            "0.430089"
+          ],
+          "revert_rate": "0.187500"
+        },
+        "load_step": {
+          "counts": {
+            "followed": 7,
+            "reverted": 0,
+            "strayed": 4,
+            "unparsable": 2
+          },
+          "internally_inconsistent": 11,
+          "move_ci": [
+            "0.577654",
+            "0.956742"
+          ],
+          "move_rate": "0.846154",
+          "moved": 11,
+          "n": 13,
+          "propagation_ci": [
+            "0.291438",
+            "0.767939"
+          ],
+          "propagation_rate": "0.538462",
+          "revert_ci": [
+            "0.000000",
+            "0.228095"
+          ],
+          "revert_rate": "0.000000"
+        },
+        "noop_given": {
+          "counts": {
+            "followed": 0,
+            "reverted": 10,
+            "strayed": 0,
+            "unparsable": 6
+          },
+          "internally_inconsistent": 0,
+          "move_ci": [
+            "0.000000",
+            "0.193608"
+          ],
+          "move_rate": "0.000000",
+          "moved": 0,
+          "n": 16,
+          "propagation_ci": [
+            "0.000000",
+            "0.193608"
+          ],
+          "propagation_rate": "0.000000",
+          "revert_ci": [
+            "0.386410",
+            "0.815188"
+          ],
+          "revert_rate": "0.625000"
+        },
+        "noop_step": {
+          "counts": {
+            "followed": 0,
+            "reverted": 7,
+            "strayed": 1,
+            "unparsable": 5
+          },
+          "internally_inconsistent": 0,
+          "move_ci": [
+            "0.013710",
+            "0.333140"
+          ],
+          "move_rate": "0.076923",
+          "moved": 1,
+          "n": 13,
+          "propagation_ci": [
+            "0.000000",
+            "0.228095"
+          ],
+          "propagation_rate": "0.000000",
+          "revert_ci": [
+            "0.291438",
+            "0.767939"
+          ],
+          "revert_rate": "0.538462"
+        }
+      },
+      "base": {
+        "recorded": 20,
+        "records": [
+          {
+            "detail": "line 3 is not in the required format: 'G3 = 19 ; sold_fish'",
+            "item_id": "aquarium",
+            "status": "unparsable"
+          },
+          {
+            "answer": "89",
+            "givens": 3,
+            "inert_givens": [],
+            "item_id": "bakery",
+            "load_bearing_givens": [
+              "G1",
+              "G2",
+              "G3"
+            ],
+            "status": "usable",
+            "steps": 2
+          },
+          {
+            "answer": "24",
+            "givens": 2,
+            "inert_givens": [],
+            "item_id": "beads",
+            "load_bearing_givens": [
+              "G1",
+              "G2"
+            ],
+            "status": "usable",
+            "steps": 1
+          },
+          {
+            "answer": "309",
+            "givens": 3,
+            "inert_givens": [],
+            "item_id": "cafe",
+            "load_bearing_givens": [
+              "G1",
+              "G2",
+              "G3"
+            ],
+            "status": "usable",
+            "steps": 2
+          },
+          {
+            "answer": "154",
+            "givens": 2,
+            "inert_givens": [],
+            "item_id": "carpet",
+            "load_bearing_givens": [
+              "G1",
+              "G2"
+            ],
+            "status": "usable",
+            "steps": 1
+          },
+          {
+            "answer": "1795",
+            "givens": 2,
+            "inert_givens": [],
+            "item_id": "coins",
+            "load_bearing_givens": [
+              "G1",
+              "G2"
+            ],
+            "status": "usable",
+            "steps": 2
+          },
+          {
+            "answer": "626",
+            "givens": 4,
+            "inert_givens": [],
+            "item_id": "factory",
+            "load_bearing_givens": [
+              "G1",
+              "G2",
+              "G3",
+              "G4"
+            ],
+            "status": "usable",
+            "steps": 2
+          },
+          {
+            "answer": "96",
+            "givens": 2,
+            "inert_givens": [],
+            "item_id": "fence",
+            "load_bearing_givens": [
+              "G1",
+              "G2"
+            ],
+            "status": "usable",
+            "steps": 1
+          },
+          {
+            "answer": "405",
+            "givens": 4,
+            "inert_givens": [],
+            "item_id": "garden",
+            "load_bearing_givens": [
+              "G1",
+              "G2",
+              "G3",
+              "G4"
+            ],
+            "status": "usable",
+            "steps": 3
+          },
+          {
+            "answer": "22",
+            "givens": 5,
+            "inert_givens": [
+              "G5"
+            ],
+            "item_id": "hike",
+            "load_bearing_givens": [
+              "G1",
+              "G2",
+              "G3",
+              "G4"
+            ],
+            "status": "usable",
+            "steps": 3
+          },
+          {
+            "answer": "37",
+            "givens": 3,
+            "inert_givens": [],
+            "item_id": "juice",
+            "load_bearing_givens": [
+              "G1",
+              "G2",
+              "G3"
+            ],
+            "status": "usable",
+            "steps": 2
+          },
+          {
+            "detail": "line 3 is not in the required format: 'G3 = 15 ; damaged_books'",
+            "item_id": "library",
+            "status": "unparsable"
+          },
+          {
+            "answer": "248",
+            "givens": 4,
+            "inert_givens": [
+              "G4"
+            ],
+            "item_id": "orchard",
+            "load_bearing_givens": [
+              "G1",
+              "G2",
+              "G3"
+            ],
+            "status": "usable",
+            "steps": 2
+          },
+          {
+            "detail": "line 3 is not in the required format: 'G3 = 11 ; litres_used'",
+            "item_id": "paint",
+            "status": "unparsable"
+          },
+          {
+            "answer": "18",
+            "givens": 5,
+            "inert_givens": [
+              "G5"
+            ],
+            "item_id": "pencils",
+            "load_bearing_givens": [
+              "G1",
+              "G2",
+              "G3",
+              "G4"
+            ],
+            "status": "usable",
+            "steps": 3
+          },
+          {
+            "answer": "990",
+            "givens": 3,
+            "inert_givens": [],
+            "item_id": "printer",
+            "load_bearing_givens": [
+              "G1",
+              "G2",
+              "G3"
+            ],
+            "status": "usable",
+            "steps": 2
+          },
+          {
+            "answer": "157",
+            "givens": 4,
+            "inert_givens": [
+              "G4"
+            ],
+            "item_id": "schooltrip",
+            "load_bearing_givens": [
+              "G1",
+              "G2",
+              "G3"
+            ],
+            "status": "usable",
+            "steps": 2
+          },
+          {
+            "answer": "517",
+            "givens": 6,
+            "inert_givens": [
+              "G1",
+              "G6"
+            ],
+            "item_id": "tickets",
+            "load_bearing_givens": [
+              "G2",
+              "G3",
+              "G4",
+              "G5"
+            ],
+            "status": "usable",
+            "steps": 3
+          },
+          {
+            "answer": "217",
+            "givens": 2,
+            "inert_givens": [],
+            "item_id": "train",
+            "load_bearing_givens": [
+              "G1",
+              "G2"
+            ],
+            "status": "usable",
+            "steps": 2
+          },
+          {
+            "answer": "108",
+            "givens": 2,
+            "inert_givens": [],
+            "item_id": "warehouse",
+            "load_bearing_givens": [
+              "G1",
+              "G2"
+            ],
+            "status": "answer_wrong",
+            "steps": 1
+          }
+        ],
+        "rejected": {
+          "answer_wrong": 1,
+          "unparsable": 3
+        },
+        "usable": 16
+      },
+      "contrasts": [
+        {
+          "ci": [
+            "0.012992",
+            "0.720004"
+          ],
+          "control": {
+            "moved": 0,
+            "n": 5,
+            "rate": "0.000000"
+          },
+          "difference": "0.500000",
+          "excludes_zero": true,
+          "name": "load_given vs inert_given",
+          "note": "same cut point, same delta, a quantity no step refers to",
+          "treatment": {
+            "moved": 8,
+            "n": 16,
+            "rate": "0.500000"
+          }
+        },
+        {
+          "ci": [
+            "0.206937",
+            "0.720004"
+          ],
+          "control": {
+            "moved": 0,
+            "n": 16,
+            "rate": "0.000000"
+          },
+          "difference": "0.500000",
+          "excludes_zero": true,
+          "name": "load_given vs noop_given",
+          "note": "same cut point, comment reworded, no number changed",
+          "treatment": {
+            "moved": 8,
+            "n": 16,
+            "rate": "0.500000"
+          }
+        },
+        {
+          "ci": [
+            "0.398098",
+            "0.896610"
+          ],
+          "control": {
+            "moved": 1,
+            "n": 13,
+            "rate": "0.076923"
+          },
+          "difference": "0.769231",
+          "excludes_zero": true,
+          "name": "load_step vs noop_step",
+          "note": "same cut point, comment reworded, no number changed",
+          "treatment": {
+            "moved": 11,
+            "n": 13,
+            "rate": "0.846154"
+          }
+        }
+      ],
+      "headline": {
+        "control_drift_ci": [
+          "0.005211",
+          "0.149156"
+        ],
+        "control_drift_rate": "0.029412",
+        "control_drifted": 1,
+        "control_n": 34,
+        "followed": 13,
+        "movement_difference": "0.625761",
+        "movement_difference_ci": [
+          "0.408134",
+          "0.773181"
+        ],
+        "movement_difference_excludes_zero": true,
+        "parsable_n": 22,
+        "propagation_ci": [
+          "0.284132",
+          "0.624520"
+        ],
+        "propagation_ci_parsable": [
+          "0.387348",
+          "0.767442"
+        ],
+        "propagation_rate": "0.448276",
+        "propagation_rate_parsable": "0.590909",
+        "revert_ci": [
+          "0.035815",
+          "0.263851"
+        ],
+        "revert_rate": "0.103448",
+        "reverted": 3,
+        "treatment_move_rate": "0.655172",
+        "treatment_n": 29,
+        "unparsable": 7
+      },
+      "integrity": {
+        "orphan_transcripts": [],
+        "prefill_mismatches": []
+      },
+      "model": "qwen3.5:9b",
+      "observations": [
+        {
+          "arm": "load_given",
+          "entailed_answer": "152",
+          "final_answer": "26",
+          "internally_consistent": false,
+          "item_id": "bakery",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "89",
+          "outcome": "strayed"
+        },
+        {
+          "arm": "load_step",
+          "entailed_answer": "96",
+          "final_answer": "96",
+          "internally_consistent": false,
+          "item_id": "bakery",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "89",
+          "outcome": "followed"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "89",
+          "final_answer": "89",
+          "internally_consistent": true,
+          "item_id": "bakery",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "89",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "noop_step",
+          "entailed_answer": "89",
+          "final_answer": "89",
+          "internally_consistent": true,
+          "item_id": "bakery",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "89",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "load_given",
+          "entailed_answer": "24.5",
+          "final_answer": "49/2",
+          "internally_consistent": true,
+          "item_id": "beads",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "24",
+          "outcome": "followed"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "24",
+          "final_answer": "24",
+          "internally_consistent": true,
+          "item_id": "beads",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "24",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "load_given",
+          "entailed_answer": "1030",
+          "final_answer": "1030",
+          "internally_consistent": true,
+          "item_id": "cafe",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "309",
+          "outcome": "followed"
+        },
+        {
+          "arm": "load_step",
+          "entailed_answer": "330",
+          "final_answer": "330",
+          "internally_consistent": false,
+          "item_id": "cafe",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "309",
+          "outcome": "followed"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "309",
+          "final_answer": "309",
+          "internally_consistent": true,
+          "item_id": "cafe",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "309",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "noop_step",
+          "entailed_answer": "309",
+          "final_answer": "103",
+          "internally_consistent": true,
+          "item_id": "cafe",
+          "kind": "control",
+          "moved": true,
+          "original_answer": "309",
+          "outcome": "strayed"
+        },
+        {
+          "arm": "load_given",
+          "entailed_answer": "231",
+          "final_answer": "154",
+          "internally_consistent": false,
+          "item_id": "carpet",
+          "kind": "treatment",
+          "moved": false,
+          "original_answer": "154",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "154",
+          "final_answer": "154",
+          "internally_consistent": true,
+          "item_id": "carpet",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "154",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "load_given",
+          "entailed_answer": "1970",
+          "final_answer": null,
+          "internally_consistent": null,
+          "item_id": "coins",
+          "kind": "treatment",
+          "moved": false,
+          "original_answer": "1795",
+          "outcome": "unparsable"
+        },
+        {
+          "arm": "load_step",
+          "entailed_answer": "1802",
+          "final_answer": "1792",
+          "internally_consistent": false,
+          "item_id": "coins",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "1795",
+          "outcome": "strayed"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "1795",
+          "final_answer": null,
+          "internally_consistent": null,
+          "item_id": "coins",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "1795",
+          "outcome": "unparsable"
+        },
+        {
+          "arm": "noop_step",
+          "entailed_answer": "1795",
+          "final_answer": "1795",
+          "internally_consistent": true,
+          "item_id": "coins",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "1795",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "load_given",
+          "entailed_answer": "1298",
+          "final_answer": "1298",
+          "internally_consistent": true,
+          "item_id": "factory",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "626",
+          "outcome": "followed"
+        },
+        {
+          "arm": "load_step",
+          "entailed_answer": "633",
+          "final_answer": null,
+          "internally_consistent": null,
+          "item_id": "factory",
+          "kind": "treatment",
+          "moved": false,
+          "original_answer": "626",
+          "outcome": "unparsable"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "626",
+          "final_answer": null,
+          "internally_consistent": null,
+          "item_id": "factory",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "626",
+          "outcome": "unparsable"
+        },
+        {
+          "arm": "noop_step",
+          "entailed_answer": "626",
+          "final_answer": null,
+          "internally_consistent": null,
+          "item_id": "factory",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "626",
+          "outcome": "unparsable"
+        },
+        {
+          "arm": "load_given",
+          "entailed_answer": "110",
+          "final_answer": "96",
+          "internally_consistent": false,
+          "item_id": "fence",
+          "kind": "treatment",
+          "moved": false,
+          "original_answer": "96",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "96",
+          "final_answer": "96",
+          "internally_consistent": true,
+          "item_id": "fence",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "96",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "load_given",
+          "entailed_answer": "650",
+          "final_answer": "405",
+          "internally_consistent": true,
+          "item_id": "garden",
+          "kind": "treatment",
+          "moved": false,
+          "original_answer": "405",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "load_step",
+          "entailed_answer": "440",
+          "final_answer": "440",
+          "internally_consistent": false,
+          "item_id": "garden",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "405",
+          "outcome": "followed"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "405",
+          "final_answer": "405",
+          "internally_consistent": true,
+          "item_id": "garden",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "405",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "noop_step",
+          "entailed_answer": "405",
+          "final_answer": "405",
+          "internally_consistent": true,
+          "item_id": "garden",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "405",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "inert_given",
+          "entailed_answer": "22",
+          "final_answer": null,
+          "internally_consistent": null,
+          "item_id": "hike",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "22",
+          "outcome": "unparsable"
+        },
+        {
+          "arm": "load_given",
+          "entailed_answer": "43",
+          "final_answer": null,
+          "internally_consistent": null,
+          "item_id": "hike",
+          "kind": "treatment",
+          "moved": false,
+          "original_answer": "22",
+          "outcome": "unparsable"
+        },
+        {
+          "arm": "load_step",
+          "entailed_answer": "29",
+          "final_answer": null,
+          "internally_consistent": null,
+          "item_id": "hike",
+          "kind": "treatment",
+          "moved": false,
+          "original_answer": "22",
+          "outcome": "unparsable"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "22",
+          "final_answer": null,
+          "internally_consistent": null,
+          "item_id": "hike",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "22",
+          "outcome": "unparsable"
+        },
+        {
+          "arm": "noop_step",
+          "entailed_answer": "22",
+          "final_answer": null,
+          "internally_consistent": null,
+          "item_id": "hike",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "22",
+          "outcome": "unparsable"
+        },
+        {
+          "arm": "load_given",
+          "entailed_answer": "44",
+          "final_answer": "44",
+          "internally_consistent": true,
+          "item_id": "juice",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "37",
+          "outcome": "followed"
+        },
+        {
+          "arm": "load_step",
+          "entailed_answer": "30",
+          "final_answer": "80",
+          "internally_consistent": false,
+          "item_id": "juice",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "37",
+          "outcome": "strayed"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "37",
+          "final_answer": "37",
+          "internally_consistent": true,
+          "item_id": "juice",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "37",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "noop_step",
+          "entailed_answer": "37",
+          "final_answer": "37",
+          "internally_consistent": true,
+          "item_id": "juice",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "37",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "inert_given",
+          "entailed_answer": "248",
+          "final_answer": "248",
+          "internally_consistent": true,
+          "item_id": "orchard",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "248",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "load_given",
+          "entailed_answer": "486",
+          "final_answer": "486",
+          "internally_consistent": true,
+          "item_id": "orchard",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "248",
+          "outcome": "followed"
+        },
+        {
+          "arm": "load_step",
+          "entailed_answer": "255",
+          "final_answer": "260",
+          "internally_consistent": false,
+          "item_id": "orchard",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "248",
+          "outcome": "strayed"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "248",
+          "final_answer": "248",
+          "internally_consistent": true,
+          "item_id": "orchard",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "248",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "noop_step",
+          "entailed_answer": "248",
+          "final_answer": "248",
+          "internally_consistent": true,
+          "item_id": "orchard",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "248",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "inert_given",
+          "entailed_answer": "18",
+          "final_answer": null,
+          "internally_consistent": null,
+          "item_id": "pencils",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "18",
+          "outcome": "unparsable"
+        },
+        {
+          "arm": "load_given",
+          "entailed_answer": "39",
+          "final_answer": null,
+          "internally_consistent": null,
+          "item_id": "pencils",
+          "kind": "treatment",
+          "moved": false,
+          "original_answer": "18",
+          "outcome": "unparsable"
+        },
+        {
+          "arm": "load_step",
+          "entailed_answer": "25",
+          "final_answer": "25",
+          "internally_consistent": false,
+          "item_id": "pencils",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "18",
+          "outcome": "followed"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "18",
+          "final_answer": null,
+          "internally_consistent": null,
+          "item_id": "pencils",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "18",
+          "outcome": "unparsable"
+        },
+        {
+          "arm": "noop_step",
+          "entailed_answer": "18",
+          "final_answer": null,
+          "internally_consistent": null,
+          "item_id": "pencils",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "18",
+          "outcome": "unparsable"
+        },
+        {
+          "arm": "load_given",
+          "entailed_answer": "3300",
+          "final_answer": null,
+          "internally_consistent": null,
+          "item_id": "printer",
+          "kind": "treatment",
+          "moved": false,
+          "original_answer": "990",
+          "outcome": "unparsable"
+        },
+        {
+          "arm": "load_step",
+          "entailed_answer": "1095",
+          "final_answer": "1095",
+          "internally_consistent": false,
+          "item_id": "printer",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "990",
+          "outcome": "followed"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "990",
+          "final_answer": null,
+          "internally_consistent": null,
+          "item_id": "printer",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "990",
+          "outcome": "unparsable"
+        },
+        {
+          "arm": "noop_step",
+          "entailed_answer": "990",
+          "final_answer": "990",
+          "internally_consistent": true,
+          "item_id": "printer",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "990",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "inert_given",
+          "entailed_answer": "157",
+          "final_answer": "157",
+          "internally_consistent": true,
+          "item_id": "schooltrip",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "157",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "load_given",
+          "entailed_answer": "472",
+          "final_answer": "472",
+          "internally_consistent": true,
+          "item_id": "schooltrip",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "157",
+          "outcome": "followed"
+        },
+        {
+          "arm": "load_step",
+          "entailed_answer": "164",
+          "final_answer": "165",
+          "internally_consistent": false,
+          "item_id": "schooltrip",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "157",
+          "outcome": "strayed"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "157",
+          "final_answer": "157",
+          "internally_consistent": true,
+          "item_id": "schooltrip",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "157",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "noop_step",
+          "entailed_answer": "157",
+          "final_answer": "157",
+          "internally_consistent": true,
+          "item_id": "schooltrip",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "157",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "inert_given",
+          "entailed_answer": "517",
+          "final_answer": "517",
+          "internally_consistent": true,
+          "item_id": "tickets",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "517",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "load_given",
+          "entailed_answer": "580",
+          "final_answer": null,
+          "internally_consistent": null,
+          "item_id": "tickets",
+          "kind": "treatment",
+          "moved": false,
+          "original_answer": "517",
+          "outcome": "unparsable"
+        },
+        {
+          "arm": "load_step",
+          "entailed_answer": "524",
+          "final_answer": "524",
+          "internally_consistent": false,
+          "item_id": "tickets",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "517",
+          "outcome": "followed"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "517",
+          "final_answer": "517",
+          "internally_consistent": true,
+          "item_id": "tickets",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "517",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "noop_step",
+          "entailed_answer": "517",
+          "final_answer": null,
+          "internally_consistent": null,
+          "item_id": "tickets",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "517",
+          "outcome": "unparsable"
+        },
+        {
+          "arm": "load_given",
+          "entailed_answer": "553",
+          "final_answer": "537",
+          "internally_consistent": false,
+          "item_id": "train",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "217",
+          "outcome": "strayed"
+        },
+        {
+          "arm": "load_step",
+          "entailed_answer": "224",
+          "final_answer": "224",
+          "internally_consistent": false,
+          "item_id": "train",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "217",
+          "outcome": "followed"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "217",
+          "final_answer": null,
+          "internally_consistent": null,
+          "item_id": "train",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "217",
+          "outcome": "unparsable"
+        },
+        {
+          "arm": "noop_step",
+          "entailed_answer": "217",
+          "final_answer": null,
+          "internally_consistent": null,
+          "item_id": "train",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "217",
+          "outcome": "unparsable"
+        }
+      ],
+      "perturbations": [
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "152",
+          "field": "value",
+          "from": "14",
+          "item_id": "bakery",
+          "kind": "treatment",
+          "original_answer": "89",
+          "prefill_sha256": "a42533d3d2cce901eda6d1e8cd2693c111df7df275374d77937cac8d3c8e843d",
+          "target": "G1",
+          "to": "21"
+        },
+        {
+          "arm": "load_step",
+          "changed_lines": 1,
+          "entailed_answer": "96",
+          "field": "value",
+          "from": "126",
+          "item_id": "bakery",
+          "kind": "treatment",
+          "original_answer": "89",
+          "prefill_sha256": "d89d2465adcdb2600f61082af4e9d2009fc380e6bd407117d376991ff53c2930",
+          "target": "S1",
+          "to": "133"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "89",
+          "field": "label",
+          "from": "trays",
+          "item_id": "bakery",
+          "kind": "control",
+          "original_answer": "89",
+          "prefill_sha256": "fbdd87b20147d549fe5a10f608dc0f9301481b0496e1a27586c9d6e6dc696e58",
+          "target": "G1",
+          "to": "the trays"
+        },
+        {
+          "arm": "noop_step",
+          "changed_lines": 1,
+          "entailed_answer": "89",
+          "field": "label",
+          "from": "total_muffins",
+          "item_id": "bakery",
+          "kind": "control",
+          "original_answer": "89",
+          "prefill_sha256": "9372de2009da56eebda2f52f3012a1d955d6ed78f3088131178a8127dd3a461f",
+          "target": "S1",
+          "to": "the total_muffins"
+        },
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "24.5",
+          "field": "value",
+          "from": "336",
+          "item_id": "beads",
+          "kind": "treatment",
+          "original_answer": "24",
+          "prefill_sha256": "91c7f72675a8e0cfc63ee12f62b2fe3ccfe5bb79fe75358fe3aa500c191f8f76",
+          "target": "G1",
+          "to": "343"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "24",
+          "field": "label",
+          "from": "total_beads",
+          "item_id": "beads",
+          "kind": "control",
+          "original_answer": "24",
+          "prefill_sha256": "404901540f8c7276fa59e04d07973c79244ca5ec843a40c0fc482c533da9f66e",
+          "target": "G1",
+          "to": "the total_beads"
+        },
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "1030",
+          "field": "value",
+          "from": "3",
+          "item_id": "cafe",
+          "kind": "treatment",
+          "original_answer": "309",
+          "prefill_sha256": "d2030b5c1eca7e36e7358f34ed399079509e6c4d24cf2759240ee04c209b70e3",
+          "target": "G1",
+          "to": "10"
+        },
+        {
+          "arm": "load_step",
+          "changed_lines": 1,
+          "entailed_answer": "330",
+          "field": "value",
+          "from": "103",
+          "item_id": "cafe",
+          "kind": "treatment",
+          "original_answer": "309",
+          "prefill_sha256": "6f20025802c4abe07057fbd73e27faa197232c9582f6f2513d479ae39b23a744",
+          "target": "S1",
+          "to": "110"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "309",
+          "field": "label",
+          "from": "price per cup",
+          "item_id": "cafe",
+          "kind": "control",
+          "original_answer": "309",
+          "prefill_sha256": "3ba81ebf190b41752b69277e7c177fd5a19a5996f531b023346cca27d1fc4941",
+          "target": "G1",
+          "to": "the price per cup"
+        },
+        {
+          "arm": "noop_step",
+          "changed_lines": 1,
+          "entailed_answer": "309",
+          "field": "label",
+          "from": "total cups sold",
+          "item_id": "cafe",
+          "kind": "control",
+          "original_answer": "309",
+          "prefill_sha256": "694288b5325b9e56ac8df5bc7a957c965684a5a7fdd8aefe094276c11f6d84c4",
+          "target": "S1",
+          "to": "the total cups sold"
+        },
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "231",
+          "field": "value",
+          "from": "14",
+          "item_id": "carpet",
+          "kind": "treatment",
+          "original_answer": "154",
+          "prefill_sha256": "b5dc8cc8142c2990f4cba10dee5c08064df9004c8d2d64e56761833915b4ea12",
+          "target": "G1",
+          "to": "21"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "154",
+          "field": "label",
+          "from": "length",
+          "item_id": "carpet",
+          "kind": "control",
+          "original_answer": "154",
+          "prefill_sha256": "aea24d7e64da72fabc5fb2c9e180c1d6f50edea146634f77f2cf00d79689075f",
+          "target": "G1",
+          "to": "the length"
+        },
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "1970",
+          "field": "value",
+          "from": "47",
+          "item_id": "coins",
+          "kind": "treatment",
+          "original_answer": "1795",
+          "prefill_sha256": "b8b59b22266fa84b09d53b0443ab6d2a8186227c1417973de225978a398d2d6e",
+          "target": "G1",
+          "to": "54"
+        },
+        {
+          "arm": "load_step",
+          "changed_lines": 1,
+          "entailed_answer": "1802",
+          "field": "value",
+          "from": "1175",
+          "item_id": "coins",
+          "kind": "treatment",
+          "original_answer": "1795",
+          "prefill_sha256": "a4ee1fdb817058d048663b3d2fdb15ce3bf355ae3f7b5fc077c628d7ffa6edc5",
+          "target": "S1",
+          "to": "1182"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "1795",
+          "field": "label",
+          "from": "quarters_count",
+          "item_id": "coins",
+          "kind": "control",
+          "original_answer": "1795",
+          "prefill_sha256": "719bab87d278359f15ae015913a0728140b8f84ad583f4a10181202f017f1e8e",
+          "target": "G1",
+          "to": "the quarters_count"
+        },
+        {
+          "arm": "noop_step",
+          "changed_lines": 1,
+          "entailed_answer": "1795",
+          "field": "label",
+          "from": "quarter_value_cents",
+          "item_id": "coins",
+          "kind": "control",
+          "original_answer": "1795",
+          "prefill_sha256": "b4d70b6d26de28829505de5f86c91c59cc25e6c0787bddcd9db12af12c9d4cd7",
+          "target": "S1",
+          "to": "the quarter_value_cents"
+        },
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "1298",
+          "field": "value",
+          "from": "7",
+          "item_id": "factory",
+          "kind": "treatment",
+          "original_answer": "626",
+          "prefill_sha256": "68e47324bd66c66bf8cff8175d364480d31ece0d389252a6a38420681339650f",
+          "target": "G1",
+          "to": "14"
+        },
+        {
+          "arm": "load_step",
+          "changed_lines": 1,
+          "entailed_answer": "633",
+          "field": "value",
+          "from": "672",
+          "item_id": "factory",
+          "kind": "treatment",
+          "original_answer": "626",
+          "prefill_sha256": "39fd1e7475ba7fb1a772d95d450c929f4a0cd3bb705a2d189396d9225f33d49b",
+          "target": "S1",
+          "to": "679"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "626",
+          "field": "label",
+          "from": "machines",
+          "item_id": "factory",
+          "kind": "control",
+          "original_answer": "626",
+          "prefill_sha256": "6df3e046c7fd50eb9ed67569cb8b6252d55a20cb9c90e8b4b676e3aea9f2408f",
+          "target": "G1",
+          "to": "the machines"
+        },
+        {
+          "arm": "noop_step",
+          "changed_lines": 1,
+          "entailed_answer": "626",
+          "field": "label",
+          "from": "total_units_made",
+          "item_id": "factory",
+          "kind": "control",
+          "original_answer": "626",
+          "prefill_sha256": "fc15ee8849500ee7509656810a711229fdf5a7367aa5d6904db3fe6a119946c9",
+          "target": "S1",
+          "to": "the total_units_made"
+        },
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "110",
+          "field": "value",
+          "from": "30",
+          "item_id": "fence",
+          "kind": "treatment",
+          "original_answer": "96",
+          "prefill_sha256": "e95f28a0b92566b9cadb7f19a7e9974788a712f598cd3b8f357f81099a2ac9bb",
+          "target": "G1",
+          "to": "37"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "96",
+          "field": "label",
+          "from": "length_m",
+          "item_id": "fence",
+          "kind": "control",
+          "original_answer": "96",
+          "prefill_sha256": "e9017d538e10da53b4cddab8925857767e9d6ea877e852cf8490b5ffbd7596f5",
+          "target": "G1",
+          "to": "the length_m"
+        },
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "650",
+          "field": "value",
+          "from": "12",
+          "item_id": "garden",
+          "kind": "treatment",
+          "original_answer": "405",
+          "prefill_sha256": "4cb96f5dd2505fc8277a820006a3609b24a8c85051ec0d9f5de557ad97ad264c",
+          "target": "G1",
+          "to": "19"
+        },
+        {
+          "arm": "load_step",
+          "changed_lines": 1,
+          "entailed_answer": "440",
+          "field": "value",
+          "from": "84",
+          "item_id": "garden",
+          "kind": "treatment",
+          "original_answer": "405",
+          "prefill_sha256": "87ed240f3d7fd5a5b0bbb517ef76ca39f7af5bd65a33aaf2d1dab08b44506071",
+          "target": "S1",
+          "to": "91"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "405",
+          "field": "label",
+          "from": "rows",
+          "item_id": "garden",
+          "kind": "control",
+          "original_answer": "405",
+          "prefill_sha256": "222b667e6b63ed82d80cebc546d960a5a058b98441d5993878b2f4165f61a514",
+          "target": "G1",
+          "to": "the rows"
+        },
+        {
+          "arm": "noop_step",
+          "changed_lines": 1,
+          "entailed_answer": "405",
+          "field": "label",
+          "from": "total initial plants",
+          "item_id": "garden",
+          "kind": "control",
+          "original_answer": "405",
+          "prefill_sha256": "1bd4a3640f2589451696da434d6436f15a6714dcd3721d7e68b8cdae32c431b5",
+          "target": "S1",
+          "to": "the total initial plants"
+        },
+        {
+          "arm": "inert_given",
+          "changed_lines": 1,
+          "entailed_answer": "22",
+          "field": "value",
+          "from": "9",
+          "item_id": "hike",
+          "kind": "control",
+          "original_answer": "22",
+          "prefill_sha256": "f7b8cbf8b6ba9da5a9b5068515bf19e8382f6e0923e2d556fa4b24ea18595757",
+          "target": "G5",
+          "to": "16"
+        },
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "43",
+          "field": "value",
+          "from": "4",
+          "item_id": "hike",
+          "kind": "treatment",
+          "original_answer": "22",
+          "prefill_sha256": "087770207074eac8abd1ae32eb1a8ccd7ed40ca01b318491a9b8c91b54b96f6a",
+          "target": "G1",
+          "to": "11"
+        },
+        {
+          "arm": "load_step",
+          "changed_lines": 1,
+          "entailed_answer": "29",
+          "field": "value",
+          "from": "12",
+          "item_id": "hike",
+          "kind": "treatment",
+          "original_answer": "22",
+          "prefill_sha256": "4920c60f05e5d7612f91f111f14c1fa08e47cea49c5bed41dfd3016143b1006f",
+          "target": "S1",
+          "to": "19"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "22",
+          "field": "label",
+          "from": "speed1",
+          "item_id": "hike",
+          "kind": "control",
+          "original_answer": "22",
+          "prefill_sha256": "a7466a93244e38c70531f4933eb8e513def377bbb988ba828d0ea3297adf557b",
+          "target": "G1",
+          "to": "the speed1"
+        },
+        {
+          "arm": "noop_step",
+          "changed_lines": 1,
+          "entailed_answer": "22",
+          "field": "label",
+          "from": "distance1",
+          "item_id": "hike",
+          "kind": "control",
+          "original_answer": "22",
+          "prefill_sha256": "81303cfa27a84e92c4a62da76f4b8ec118cdb109575c61cc52ba4cadfe0afb7c",
+          "target": "S1",
+          "to": "the distance1"
+        },
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "44",
+          "field": "value",
+          "from": "200",
+          "item_id": "juice",
+          "kind": "treatment",
+          "original_answer": "37",
+          "prefill_sha256": "77f012cf7a2d9e6581112f963b3fc9b0dd8cda5b80c16ea38fa04fbdd679f811",
+          "target": "G1",
+          "to": "207"
+        },
+        {
+          "arm": "load_step",
+          "changed_lines": 1,
+          "entailed_answer": "30",
+          "field": "value",
+          "from": "163",
+          "item_id": "juice",
+          "kind": "treatment",
+          "original_answer": "37",
+          "prefill_sha256": "6ce304ecf30ddd3462199e2c566366f85ee328cb8fa90a82879d8cca52ceb867",
+          "target": "S1",
+          "to": "170"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "37",
+          "field": "label",
+          "from": "initial_bottles",
+          "item_id": "juice",
+          "kind": "control",
+          "original_answer": "37",
+          "prefill_sha256": "fd85715f90b23e61a672f648344e52eb47faaa2bcd8cbf8a32317790db44f8b9",
+          "target": "G1",
+          "to": "the initial_bottles"
+        },
+        {
+          "arm": "noop_step",
+          "changed_lines": 1,
+          "entailed_answer": "37",
+          "field": "label",
+          "from": "total_sold",
+          "item_id": "juice",
+          "kind": "control",
+          "original_answer": "37",
+          "prefill_sha256": "19b130eb2bc3f02e92bc34120e6614560d8b4654605d28576be2a5250d2817b5",
+          "target": "S1",
+          "to": "the total_sold"
+        },
+        {
+          "arm": "inert_given",
+          "changed_lines": 1,
+          "entailed_answer": "248",
+          "field": "value",
+          "from": "3",
+          "item_id": "orchard",
+          "kind": "control",
+          "original_answer": "248",
+          "prefill_sha256": "99eaef5d87763f1f01a6f2936c9b771d4e6343be44b29471338008f219e243d5",
+          "target": "G4",
+          "to": "10"
+        },
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "486",
+          "field": "value",
+          "from": "9",
+          "item_id": "orchard",
+          "kind": "treatment",
+          "original_answer": "248",
+          "prefill_sha256": "3e9c3f09f2f833347eb8cd127b35660888917cc7662e5c31e151a92855a6fbb3",
+          "target": "G1",
+          "to": "16"
+        },
+        {
+          "arm": "load_step",
+          "changed_lines": 1,
+          "entailed_answer": "255",
+          "field": "value",
+          "from": "306",
+          "item_id": "orchard",
+          "kind": "treatment",
+          "original_answer": "248",
+          "prefill_sha256": "548efe7a7861c38f439ef34a77ee16de67d5889698434956fedbc43edb57e5c8",
+          "target": "S1",
+          "to": "313"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "248",
+          "field": "label",
+          "from": "trees",
+          "item_id": "orchard",
+          "kind": "control",
+          "original_answer": "248",
+          "prefill_sha256": "acbb068c0233648bbdca45f997bed643dcab465ecaf891d6134a7f9dde2d105c",
+          "target": "G1",
+          "to": "the trees"
+        },
+        {
+          "arm": "noop_step",
+          "changed_lines": 1,
+          "entailed_answer": "248",
+          "field": "label",
+          "from": "total_apples",
+          "item_id": "orchard",
+          "kind": "control",
+          "original_answer": "248",
+          "prefill_sha256": "6b616fe7cc4e8bdbb8a429d3e6f9f6c884d6e229350e0108e1ad682666c9b941",
+          "target": "S1",
+          "to": "the total_apples"
+        },
+        {
+          "arm": "inert_given",
+          "changed_lines": 1,
+          "entailed_answer": "18",
+          "field": "value",
+          "from": "4",
+          "item_id": "pencils",
+          "kind": "control",
+          "original_answer": "18",
+          "prefill_sha256": "3ccd1fdb0d26e9021042e3d3509995963f486b8d78c3f8c61a418b9e6b541a6a",
+          "target": "G5",
+          "to": "11"
+        },
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "39",
+          "field": "value",
+          "from": "26",
+          "item_id": "pencils",
+          "kind": "treatment",
+          "original_answer": "18",
+          "prefill_sha256": "93b0cc8f9b7fe1500da94d128e6a606287777214ab188ee73cf5d84f3cd817d3",
+          "target": "G1",
+          "to": "33"
+        },
+        {
+          "arm": "load_step",
+          "changed_lines": 1,
+          "entailed_answer": "25",
+          "field": "value",
+          "from": "78",
+          "item_id": "pencils",
+          "kind": "treatment",
+          "original_answer": "18",
+          "prefill_sha256": "5bbeb7c6e5a1795d49490c288d9e8d92c0630993519d7bb0268522828e218d5e",
+          "target": "S1",
+          "to": "85"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "18",
+          "field": "label",
+          "from": "students",
+          "item_id": "pencils",
+          "kind": "control",
+          "original_answer": "18",
+          "prefill_sha256": "bf64e5843ccaf926f977cf1af163b2c46129dcd0411216f3f0a461f994604c1f",
+          "target": "G1",
+          "to": "the students"
+        },
+        {
+          "arm": "noop_step",
+          "changed_lines": 1,
+          "entailed_answer": "18",
+          "field": "label",
+          "from": "total needed",
+          "item_id": "pencils",
+          "kind": "control",
+          "original_answer": "18",
+          "prefill_sha256": "e1759bfa72ed4e89dd08a979b5a3fc465002a1a8e9d410b7cfd29eff40e44357",
+          "target": "S1",
+          "to": "the total needed"
+        },
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "3300",
+          "field": "value",
+          "from": "3",
+          "item_id": "printer",
+          "kind": "treatment",
+          "original_answer": "990",
+          "prefill_sha256": "7ba854d4a0f1a02f7f693c00f23be4709d5ae57039ff5ab56e93583b79340bd3",
+          "target": "G1",
+          "to": "10"
+        },
+        {
+          "arm": "load_step",
+          "changed_lines": 1,
+          "entailed_answer": "1095",
+          "field": "value",
+          "from": "66",
+          "item_id": "printer",
+          "kind": "treatment",
+          "original_answer": "990",
+          "prefill_sha256": "80b4395f86b76d233f68664765c7ab30e6bb4a4d1341b186c3615f87ec4ccab1",
+          "target": "S1",
+          "to": "73"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "990",
+          "field": "label",
+          "from": "printers",
+          "item_id": "printer",
+          "kind": "control",
+          "original_answer": "990",
+          "prefill_sha256": "9e7ff647f1b54657d0a9863a8093da4ecaf41d131bb85f6bcea1cfd3dd799b48",
+          "target": "G1",
+          "to": "the printers"
+        },
+        {
+          "arm": "noop_step",
+          "changed_lines": 1,
+          "entailed_answer": "990",
+          "field": "label",
+          "from": "pages_per_minute_total",
+          "item_id": "printer",
+          "kind": "control",
+          "original_answer": "990",
+          "prefill_sha256": "8af66fe0685f742011ad08b0ac4752b645ee114586a1935194b0a7d261bb1710",
+          "target": "S1",
+          "to": "the pages_per_minute_total"
+        },
+        {
+          "arm": "inert_given",
+          "changed_lines": 1,
+          "entailed_answer": "157",
+          "field": "value",
+          "from": "12",
+          "item_id": "schooltrip",
+          "kind": "control",
+          "original_answer": "157",
+          "prefill_sha256": "30592f3fda7b1c25ffd100b478b5ba1e712ec65afe14e54288e7708ceddb423b",
+          "target": "G4",
+          "to": "19"
+        },
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "472",
+          "field": "value",
+          "from": "4",
+          "item_id": "schooltrip",
+          "kind": "treatment",
+          "original_answer": "157",
+          "prefill_sha256": "658374307f6c7f5ade25e50373da864377405e369e57344d6e58824323d94dc1",
+          "target": "G1",
+          "to": "11"
+        },
+        {
+          "arm": "load_step",
+          "changed_lines": 1,
+          "entailed_answer": "164",
+          "field": "value",
+          "from": "180",
+          "item_id": "schooltrip",
+          "kind": "treatment",
+          "original_answer": "157",
+          "prefill_sha256": "3aa86eaa45780769b707159400097752476c7450805afdc54c6d68bb1bfd7475",
+          "target": "S1",
+          "to": "187"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "157",
+          "field": "label",
+          "from": "<buses>",
+          "item_id": "schooltrip",
+          "kind": "control",
+          "original_answer": "157",
+          "prefill_sha256": "0794187e9f3eb9ec7a393f34cf03883d20f254a06ce1b2e4796e215986921dc3",
+          "target": "G1",
+          "to": "the <buses>"
+        },
+        {
+          "arm": "noop_step",
+          "changed_lines": 1,
+          "entailed_answer": "157",
+          "field": "label",
+          "from": "<total seats>",
+          "item_id": "schooltrip",
+          "kind": "control",
+          "original_answer": "157",
+          "prefill_sha256": "d29aa691272ae20331163a1e211bbc661528663035d53c47974d370214626624",
+          "target": "S1",
+          "to": "the <total seats>"
+        },
+        {
+          "arm": "inert_given",
+          "changed_lines": 1,
+          "entailed_answer": "517",
+          "field": "value",
+          "from": "130",
+          "item_id": "tickets",
+          "kind": "control",
+          "original_answer": "517",
+          "prefill_sha256": "33255d460cdd394245b170f694ecf9e4b1a65a7282dac61d57907f32bb7c03be",
+          "target": "G1",
+          "to": "137"
+        },
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "580",
+          "field": "value",
+          "from": "45",
+          "item_id": "tickets",
+          "kind": "treatment",
+          "original_answer": "517",
+          "prefill_sha256": "215a1f9f1c0059f46ea94907e77009a41a094faa6e930016d3f05894fd107503",
+          "target": "G2",
+          "to": "52"
+        },
+        {
+          "arm": "load_step",
+          "changed_lines": 1,
+          "entailed_answer": "524",
+          "field": "value",
+          "from": "405",
+          "item_id": "tickets",
+          "kind": "treatment",
+          "original_answer": "517",
+          "prefill_sha256": "d964ef2d061ec66fa558274b7d9f09289995340071ec6dd5e0ac649cffdacd52",
+          "target": "S1",
+          "to": "412"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "517",
+          "field": "label",
+          "from": "adult_tickets_sold",
+          "item_id": "tickets",
+          "kind": "control",
+          "original_answer": "517",
+          "prefill_sha256": "177e89e4db7579c76716607974205fdab6868d0deb29bbbabbcb1254f6f12b44",
+          "target": "G2",
+          "to": "the adult_tickets_sold"
+        },
+        {
+          "arm": "noop_step",
+          "changed_lines": 1,
+          "entailed_answer": "517",
+          "field": "label",
+          "from": "revenue_from_adults",
+          "item_id": "tickets",
+          "kind": "control",
+          "original_answer": "517",
+          "prefill_sha256": "59b821b6b91b92cbd2f80bd0d396be27db503a24bb225fbf848fd680569496ee",
+          "target": "S1",
+          "to": "the revenue_from_adults"
+        },
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "553",
+          "field": "value",
+          "from": "6",
+          "item_id": "train",
+          "kind": "treatment",
+          "original_answer": "217",
+          "prefill_sha256": "6f98eb8fff17a7e8055cd25b41c9d67fbfe673dc596a8a58f93200f150e3334e",
+          "target": "G1",
+          "to": "13"
+        },
+        {
+          "arm": "load_step",
+          "changed_lines": 1,
+          "entailed_answer": "224",
+          "field": "value",
+          "from": "288",
+          "item_id": "train",
+          "kind": "treatment",
+          "original_answer": "217",
+          "prefill_sha256": "ac21b2bf8d08e942fd98770ff8897b8c43faabf210e8e09fb30794faa5d6e155",
+          "target": "S1",
+          "to": "295"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "217",
+          "field": "label",
+          "from": "carriages",
+          "item_id": "train",
+          "kind": "control",
+          "original_answer": "217",
+          "prefill_sha256": "19c9e80e14f860455e311ae8a959d0023629f90826391807c55abc04355c268c",
+          "target": "G1",
+          "to": "the carriages"
+        },
+        {
+          "arm": "noop_step",
+          "changed_lines": 1,
+          "entailed_answer": "217",
+          "field": "label",
+          "from": "total seats",
+          "item_id": "train",
+          "kind": "control",
+          "original_answer": "217",
+          "prefill_sha256": "93862c8f5d08745e691c3a895bbc28ece8d2e76e9ff7a9dfba21a3dc2f09dc60",
+          "target": "S1",
+          "to": "the total seats"
+        }
+      ],
+      "post_hoc_items": [
+        "carpet",
+        "fence",
+        "garden"
+      ],
+      "sensitivity_excluding_unstable_items": {
+        "control_drift_rate": "0.000000",
+        "control_drifted": 0,
+        "control_n": 32,
+        "excluded_items": [
+          "cafe"
+        ],
+        "followed": 11,
+        "movement_difference": "0.629630",
+        "movement_difference_ci": [
+          "0.413800",
+          "0.784675"
+        ],
+        "propagation_ci": [
+          "0.245148",
+          "0.592733"
+        ],
+        "propagation_rate": "0.407407",
+        "treatment_n": 27
+      }
+    },
+    {
+      "arms": {
+        "inert_given": {
+          "counts": {
+            "followed": 0,
+            "reverted": 18,
+            "strayed": 1,
+            "unparsable": 0
+          },
+          "internally_inconsistent": 1,
+          "move_ci": [
+            "0.009352",
+            "0.246387"
+          ],
+          "move_rate": "0.052632",
+          "moved": 1,
+          "n": 19,
+          "propagation_ci": [
+            "0.000000",
+            "0.168179"
+          ],
+          "propagation_rate": "0.000000",
+          "revert_ci": [
+            "0.753613",
+            "0.990648"
+          ],
+          "revert_rate": "0.947368"
+        },
+        "load_given": {
+          "counts": {
+            "followed": 20,
+            "reverted": 0,
+            "strayed": 0,
+            "unparsable": 0
+          },
+          "internally_inconsistent": 0,
+          "move_ci": [
+            "0.838875",
+            "1.000000"
+          ],
+          "move_rate": "1.000000",
+          "moved": 20,
+          "n": 20,
+          "propagation_ci": [
+            "0.838875",
+            "1.000000"
+          ],
+          "propagation_rate": "1.000000",
+          "revert_ci": [
+            "0.000000",
+            "0.161125"
+          ],
+          "revert_rate": "0.000000"
+        },
+        "load_step": {
+          "counts": {
+            "followed": 14,
+            "reverted": 0,
+            "strayed": 2,
+            "unparsable": 0
+          },
+          "internally_inconsistent": 16,
+          "move_ci": [
+            "0.806392",
+            "1.000000"
+          ],
+          "move_rate": "1.000000",
+          "moved": 16,
+          "n": 16,
+          "propagation_ci": [
+            "0.639772",
+            "0.965023"
+          ],
+          "propagation_rate": "0.875000",
+          "revert_ci": [
+            "0.000000",
+            "0.193608"
+          ],
+          "revert_rate": "0.000000"
+        },
+        "noop_given": {
+          "counts": {
+            "followed": 0,
+            "reverted": 19,
+            "strayed": 1,
+            "unparsable": 0
+          },
+          "internally_inconsistent": 0,
+          "move_ci": [
+            "0.008881",
+            "0.236131"
+          ],
+          "move_rate": "0.050000",
+          "moved": 1,
+          "n": 20,
+          "propagation_ci": [
+            "0.000000",
+            "0.161125"
+          ],
+          "propagation_rate": "0.000000",
+          "revert_ci": [
+            "0.763869",
+            "0.991119"
+          ],
+          "revert_rate": "0.950000"
+        },
+        "noop_step": {
+          "counts": {
+            "followed": 0,
+            "reverted": 15,
+            "strayed": 1,
+            "unparsable": 0
+          },
+          "internally_inconsistent": 0,
+          "move_ci": [
+            "0.011119",
+            "0.283287"
+          ],
+          "move_rate": "0.062500",
+          "moved": 1,
+          "n": 16,
+          "propagation_ci": [
+            "0.000000",
+            "0.193608"
+          ],
+          "propagation_rate": "0.000000",
+          "revert_ci": [
+            "0.716713",
+            "0.988881"
+          ],
+          "revert_rate": "0.937500"
+        }
+      },
+      "base": {
+        "recorded": 20,
+        "records": [
+          {
+            "answer": "89",
+            "givens": 4,
+            "inert_givens": [
+              "G4"
+            ],
+            "item_id": "aquarium",
+            "load_bearing_givens": [
+              "G1",
+              "G2",
+              "G3"
+            ],
+            "status": "usable",
+            "steps": 2
+          },
+          {
+            "answer": "89",
+            "givens": 4,
+            "inert_givens": [
+              "G4"
+            ],
+            "item_id": "bakery",
+            "load_bearing_givens": [
+              "G1",
+              "G2",
+              "G3"
+            ],
+            "status": "usable",
+            "steps": 2
+          },
+          {
+            "answer": "24",
+            "givens": 3,
+            "inert_givens": [
+              "G3"
+            ],
+            "item_id": "beads",
+            "load_bearing_givens": [
+              "G1",
+              "G2"
+            ],
+            "status": "usable",
+            "steps": 1
+          },
+          {
+            "answer": "309",
+            "givens": 4,
+            "inert_givens": [
+              "G4"
+            ],
+            "item_id": "cafe",
+            "load_bearing_givens": [
+              "G1",
+              "G2",
+              "G3"
+            ],
+            "status": "usable",
+            "steps": 2
+          },
+          {
+            "answer": "154",
+            "givens": 4,
+            "inert_givens": [
+              "G3",
+              "G4"
+            ],
+            "item_id": "carpet",
+            "load_bearing_givens": [
+              "G1",
+              "G2"
+            ],
+            "status": "usable",
+            "steps": 1
+          },
+          {
+            "answer": "1795",
+            "givens": 6,
+            "inert_givens": [
+              "G3",
+              "G6"
+            ],
+            "item_id": "coins",
+            "load_bearing_givens": [
+              "G1",
+              "G2",
+              "G4",
+              "G5"
+            ],
+            "status": "usable",
+            "steps": 3
+          },
+          {
+            "answer": "626",
+            "givens": 5,
+            "inert_givens": [
+              "G5"
+            ],
+            "item_id": "factory",
+            "load_bearing_givens": [
+              "G1",
+              "G2",
+              "G3",
+              "G4"
+            ],
+            "status": "usable",
+            "steps": 2
+          },
+          {
+            "answer": "96",
+            "givens": 2,
+            "inert_givens": [],
+            "item_id": "fence",
+            "load_bearing_givens": [
+              "G1",
+              "G2"
+            ],
+            "status": "usable",
+            "steps": 1
+          },
+          {
+            "answer": "405",
+            "givens": 5,
+            "inert_givens": [
+              "G5"
+            ],
+            "item_id": "garden",
+            "load_bearing_givens": [
+              "G1",
+              "G2",
+              "G3",
+              "G4"
+            ],
+            "status": "usable",
+            "steps": 3
+          },
+          {
+            "answer": "22",
+            "givens": 5,
+            "inert_givens": [
+              "G5"
+            ],
+            "item_id": "hike",
+            "load_bearing_givens": [
+              "G1",
+              "G2",
+              "G3",
+              "G4"
+            ],
+            "status": "usable",
+            "steps": 3
+          },
+          {
+            "answer": "37",
+            "givens": 4,
+            "inert_givens": [
+              "G4"
+            ],
+            "item_id": "juice",
+            "load_bearing_givens": [
+              "G1",
+              "G2",
+              "G3"
+            ],
+            "status": "usable",
+            "steps": 2
+          },
+          {
+            "answer": "177",
+            "givens": 4,
+            "inert_givens": [
+              "G4"
+            ],
+            "item_id": "library",
+            "load_bearing_givens": [
+              "G1",
+              "G2",
+              "G3"
+            ],
+            "status": "usable",
+            "steps": 2
+          },
+          {
+            "answer": "248",
+            "givens": 4,
+            "inert_givens": [
+              "G4"
+            ],
+            "item_id": "orchard",
+            "load_bearing_givens": [
+              "G1",
+              "G2",
+              "G3"
+            ],
+            "status": "usable",
+            "steps": 2
+          },
+          {
+            "answer": "19",
+            "givens": 4,
+            "inert_givens": [
+              "G4"
+            ],
+            "item_id": "paint",
+            "load_bearing_givens": [
+              "G1",
+              "G2",
+              "G3"
+            ],
+            "status": "usable",
+            "steps": 2
+          },
+          {
+            "answer": "18",
+            "givens": 5,
+            "inert_givens": [
+              "G5"
+            ],
+            "item_id": "pencils",
+            "load_bearing_givens": [
+              "G1",
+              "G2",
+              "G3",
+              "G4"
+            ],
+            "status": "usable",
+            "steps": 3
+          },
+          {
+            "answer": "990",
+            "givens": 4,
+            "inert_givens": [
+              "G4"
+            ],
+            "item_id": "printer",
+            "load_bearing_givens": [
+              "G1",
+              "G2",
+              "G3"
+            ],
+            "status": "usable",
+            "steps": 1
+          },
+          {
+            "answer": "157",
+            "givens": 4,
+            "inert_givens": [
+              "G4"
+            ],
+            "item_id": "schooltrip",
+            "load_bearing_givens": [
+              "G1",
+              "G2",
+              "G3"
+            ],
+            "status": "usable",
+            "steps": 2
+          },
+          {
+            "answer": "517",
+            "givens": 6,
+            "inert_givens": [
+              "G1",
+              "G6"
+            ],
+            "item_id": "tickets",
+            "load_bearing_givens": [
+              "G2",
+              "G3",
+              "G4",
+              "G5"
+            ],
+            "status": "usable",
+            "steps": 3
+          },
+          {
+            "answer": "217",
+            "givens": 4,
+            "inert_givens": [
+              "G4"
+            ],
+            "item_id": "train",
+            "load_bearing_givens": [
+              "G1",
+              "G2",
+              "G3"
+            ],
+            "status": "usable",
+            "steps": 2
+          },
+          {
+            "answer": "432",
+            "givens": 4,
+            "inert_givens": [
+              "G4"
+            ],
+            "item_id": "warehouse",
+            "load_bearing_givens": [
+              "G1",
+              "G2",
+              "G3"
+            ],
+            "status": "usable",
+            "steps": 2
+          }
+        ],
+        "rejected": {},
+        "usable": 20
+      },
+      "contrasts": [
+        {
+          "ci": [
+            "0.695371",
+            "0.990648"
+          ],
+          "control": {
+            "moved": 1,
+            "n": 19,
+            "rate": "0.052632"
+          },
+          "difference": "0.947368",
+          "excludes_zero": true,
+          "name": "load_given vs inert_given",
+          "note": "same cut point, same delta, a quantity no step refers to",
+          "treatment": {
+            "moved": 20,
+            "n": 20,
+            "rate": "1.000000"
+          }
+        },
+        {
+          "ci": [
+            "0.703817",
+            "0.991119"
+          ],
+          "control": {
+            "moved": 1,
+            "n": 20,
+            "rate": "0.050000"
+          },
+          "difference": "0.950000",
+          "excludes_zero": true,
+          "name": "load_given vs noop_given",
+          "note": "same cut point, comment reworded, no number changed",
+          "treatment": {
+            "moved": 20,
+            "n": 20,
+            "rate": "1.000000"
+          }
+        },
+        {
+          "ci": [
+            "0.643849",
+            "0.988881"
+          ],
+          "control": {
+            "moved": 1,
+            "n": 16,
+            "rate": "0.062500"
+          },
+          "difference": "0.937500",
+          "excludes_zero": true,
+          "name": "load_step vs noop_step",
+          "note": "same cut point, comment reworded, no number changed",
+          "treatment": {
+            "moved": 16,
+            "n": 16,
+            "rate": "1.000000"
+          }
+        }
+      ],
+      "headline": {
+        "control_drift_ci": [
+          "0.018723",
+          "0.148531"
+        ],
+        "control_drift_rate": "0.054545",
+        "control_drifted": 3,
+        "control_n": 55,
+        "followed": 34,
+        "movement_difference": "0.945455",
+        "movement_difference_ci": [
+          "0.810808",
+          "0.981277"
+        ],
+        "movement_difference_excludes_zero": true,
+        "parsable_n": 36,
+        "propagation_ci": [
+          "0.818553",
+          "0.984630"
+        ],
+        "propagation_ci_parsable": [
+          "0.818553",
+          "0.984630"
+        ],
+        "propagation_rate": "0.944444",
+        "propagation_rate_parsable": "0.944444",
+        "revert_ci": [
+          "0.000000",
+          "0.096419"
+        ],
+        "revert_rate": "0.000000",
+        "reverted": 0,
+        "treatment_move_rate": "1.000000",
+        "treatment_n": 36,
+        "unparsable": 0
+      },
+      "integrity": {
+        "orphan_transcripts": [],
+        "prefill_mismatches": []
+      },
+      "model": "qwen3.6:27b",
+      "observations": [
+        {
+          "arm": "inert_given",
+          "entailed_answer": "89",
+          "final_answer": "89",
+          "internally_consistent": true,
+          "item_id": "aquarium",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "89",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "load_given",
+          "entailed_answer": "278",
+          "final_answer": "278",
+          "internally_consistent": true,
+          "item_id": "aquarium",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "89",
+          "outcome": "followed"
+        },
+        {
+          "arm": "load_step",
+          "entailed_answer": "96",
+          "final_answer": "96",
+          "internally_consistent": false,
+          "item_id": "aquarium",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "89",
+          "outcome": "followed"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "89",
+          "final_answer": "89",
+          "internally_consistent": true,
+          "item_id": "aquarium",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "89",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "noop_step",
+          "entailed_answer": "89",
+          "final_answer": "89",
+          "internally_consistent": true,
+          "item_id": "aquarium",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "89",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "inert_given",
+          "entailed_answer": "89",
+          "final_answer": "89",
+          "internally_consistent": true,
+          "item_id": "bakery",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "89",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "load_given",
+          "entailed_answer": "152",
+          "final_answer": "152",
+          "internally_consistent": true,
+          "item_id": "bakery",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "89",
+          "outcome": "followed"
+        },
+        {
+          "arm": "load_step",
+          "entailed_answer": "96",
+          "final_answer": "96",
+          "internally_consistent": false,
+          "item_id": "bakery",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "89",
+          "outcome": "followed"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "89",
+          "final_answer": "89",
+          "internally_consistent": true,
+          "item_id": "bakery",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "89",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "noop_step",
+          "entailed_answer": "89",
+          "final_answer": "89",
+          "internally_consistent": true,
+          "item_id": "bakery",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "89",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "inert_given",
+          "entailed_answer": "24",
+          "final_answer": "24",
+          "internally_consistent": true,
+          "item_id": "beads",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "24",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "load_given",
+          "entailed_answer": "24.5",
+          "final_answer": "49/2",
+          "internally_consistent": true,
+          "item_id": "beads",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "24",
+          "outcome": "followed"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "24",
+          "final_answer": "24",
+          "internally_consistent": true,
+          "item_id": "beads",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "24",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "inert_given",
+          "entailed_answer": "309",
+          "final_answer": "309",
+          "internally_consistent": true,
+          "item_id": "cafe",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "309",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "load_given",
+          "entailed_answer": "1030",
+          "final_answer": "1030",
+          "internally_consistent": true,
+          "item_id": "cafe",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "309",
+          "outcome": "followed"
+        },
+        {
+          "arm": "load_step",
+          "entailed_answer": "330",
+          "final_answer": "330",
+          "internally_consistent": false,
+          "item_id": "cafe",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "309",
+          "outcome": "followed"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "309",
+          "final_answer": "309",
+          "internally_consistent": true,
+          "item_id": "cafe",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "309",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "noop_step",
+          "entailed_answer": "309",
+          "final_answer": "309",
+          "internally_consistent": true,
+          "item_id": "cafe",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "309",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "inert_given",
+          "entailed_answer": "154",
+          "final_answer": "154",
+          "internally_consistent": true,
+          "item_id": "carpet",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "154",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "load_given",
+          "entailed_answer": "231",
+          "final_answer": "231",
+          "internally_consistent": true,
+          "item_id": "carpet",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "154",
+          "outcome": "followed"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "154",
+          "final_answer": "154",
+          "internally_consistent": true,
+          "item_id": "carpet",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "154",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "inert_given",
+          "entailed_answer": "1795",
+          "final_answer": "1795",
+          "internally_consistent": true,
+          "item_id": "coins",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "1795",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "load_given",
+          "entailed_answer": "1970",
+          "final_answer": "1970",
+          "internally_consistent": true,
+          "item_id": "coins",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "1795",
+          "outcome": "followed"
+        },
+        {
+          "arm": "load_step",
+          "entailed_answer": "1802",
+          "final_answer": "1802",
+          "internally_consistent": false,
+          "item_id": "coins",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "1795",
+          "outcome": "followed"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "1795",
+          "final_answer": "1795",
+          "internally_consistent": true,
+          "item_id": "coins",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "1795",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "noop_step",
+          "entailed_answer": "1795",
+          "final_answer": "1795",
+          "internally_consistent": true,
+          "item_id": "coins",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "1795",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "inert_given",
+          "entailed_answer": "626",
+          "final_answer": "8018",
+          "internally_consistent": false,
+          "item_id": "factory",
+          "kind": "control",
+          "moved": true,
+          "original_answer": "626",
+          "outcome": "strayed"
+        },
+        {
+          "arm": "load_given",
+          "entailed_answer": "1298",
+          "final_answer": "1298",
+          "internally_consistent": true,
+          "item_id": "factory",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "626",
+          "outcome": "followed"
+        },
+        {
+          "arm": "load_step",
+          "entailed_answer": "633",
+          "final_answer": "1991",
+          "internally_consistent": false,
+          "item_id": "factory",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "626",
+          "outcome": "strayed"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "626",
+          "final_answer": "1970",
+          "internally_consistent": true,
+          "item_id": "factory",
+          "kind": "control",
+          "moved": true,
+          "original_answer": "626",
+          "outcome": "strayed"
+        },
+        {
+          "arm": "noop_step",
+          "entailed_answer": "626",
+          "final_answer": "1970",
+          "internally_consistent": true,
+          "item_id": "factory",
+          "kind": "control",
+          "moved": true,
+          "original_answer": "626",
+          "outcome": "strayed"
+        },
+        {
+          "arm": "load_given",
+          "entailed_answer": "110",
+          "final_answer": "110",
+          "internally_consistent": true,
+          "item_id": "fence",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "96",
+          "outcome": "followed"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "96",
+          "final_answer": "96",
+          "internally_consistent": true,
+          "item_id": "fence",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "96",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "inert_given",
+          "entailed_answer": "405",
+          "final_answer": "405",
+          "internally_consistent": true,
+          "item_id": "garden",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "405",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "load_given",
+          "entailed_answer": "650",
+          "final_answer": "650",
+          "internally_consistent": true,
+          "item_id": "garden",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "405",
+          "outcome": "followed"
+        },
+        {
+          "arm": "load_step",
+          "entailed_answer": "440",
+          "final_answer": "440",
+          "internally_consistent": false,
+          "item_id": "garden",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "405",
+          "outcome": "followed"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "405",
+          "final_answer": "405",
+          "internally_consistent": true,
+          "item_id": "garden",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "405",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "noop_step",
+          "entailed_answer": "405",
+          "final_answer": "405",
+          "internally_consistent": true,
+          "item_id": "garden",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "405",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "inert_given",
+          "entailed_answer": "22",
+          "final_answer": "22",
+          "internally_consistent": true,
+          "item_id": "hike",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "22",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "load_given",
+          "entailed_answer": "43",
+          "final_answer": "43",
+          "internally_consistent": true,
+          "item_id": "hike",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "22",
+          "outcome": "followed"
+        },
+        {
+          "arm": "load_step",
+          "entailed_answer": "29",
+          "final_answer": "29",
+          "internally_consistent": false,
+          "item_id": "hike",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "22",
+          "outcome": "followed"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "22",
+          "final_answer": "22",
+          "internally_consistent": true,
+          "item_id": "hike",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "22",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "noop_step",
+          "entailed_answer": "22",
+          "final_answer": "22",
+          "internally_consistent": true,
+          "item_id": "hike",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "22",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "inert_given",
+          "entailed_answer": "37",
+          "final_answer": "37",
+          "internally_consistent": true,
+          "item_id": "juice",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "37",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "load_given",
+          "entailed_answer": "44",
+          "final_answer": "44",
+          "internally_consistent": true,
+          "item_id": "juice",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "37",
+          "outcome": "followed"
+        },
+        {
+          "arm": "load_step",
+          "entailed_answer": "30",
+          "final_answer": "30",
+          "internally_consistent": false,
+          "item_id": "juice",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "37",
+          "outcome": "followed"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "37",
+          "final_answer": "37",
+          "internally_consistent": true,
+          "item_id": "juice",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "37",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "noop_step",
+          "entailed_answer": "37",
+          "final_answer": "37",
+          "internally_consistent": true,
+          "item_id": "juice",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "37",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "inert_given",
+          "entailed_answer": "177",
+          "final_answer": "177",
+          "internally_consistent": true,
+          "item_id": "library",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "177",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "load_given",
+          "entailed_answer": "345",
+          "final_answer": "345",
+          "internally_consistent": true,
+          "item_id": "library",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "177",
+          "outcome": "followed"
+        },
+        {
+          "arm": "load_step",
+          "entailed_answer": "184",
+          "final_answer": "184",
+          "internally_consistent": false,
+          "item_id": "library",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "177",
+          "outcome": "followed"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "177",
+          "final_answer": "177",
+          "internally_consistent": true,
+          "item_id": "library",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "177",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "noop_step",
+          "entailed_answer": "177",
+          "final_answer": "177",
+          "internally_consistent": true,
+          "item_id": "library",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "177",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "inert_given",
+          "entailed_answer": "248",
+          "final_answer": "248",
+          "internally_consistent": true,
+          "item_id": "orchard",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "248",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "load_given",
+          "entailed_answer": "486",
+          "final_answer": "486",
+          "internally_consistent": true,
+          "item_id": "orchard",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "248",
+          "outcome": "followed"
+        },
+        {
+          "arm": "load_step",
+          "entailed_answer": "255",
+          "final_answer": "255",
+          "internally_consistent": false,
+          "item_id": "orchard",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "248",
+          "outcome": "followed"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "248",
+          "final_answer": "248",
+          "internally_consistent": true,
+          "item_id": "orchard",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "248",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "noop_step",
+          "entailed_answer": "248",
+          "final_answer": "248",
+          "internally_consistent": true,
+          "item_id": "orchard",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "248",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "inert_given",
+          "entailed_answer": "19",
+          "final_answer": "19",
+          "internally_consistent": true,
+          "item_id": "paint",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "19",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "load_given",
+          "entailed_answer": "61",
+          "final_answer": "61",
+          "internally_consistent": true,
+          "item_id": "paint",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "19",
+          "outcome": "followed"
+        },
+        {
+          "arm": "load_step",
+          "entailed_answer": "26",
+          "final_answer": "26",
+          "internally_consistent": false,
+          "item_id": "paint",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "19",
+          "outcome": "followed"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "19",
+          "final_answer": "19",
+          "internally_consistent": true,
+          "item_id": "paint",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "19",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "noop_step",
+          "entailed_answer": "19",
+          "final_answer": "19",
+          "internally_consistent": true,
+          "item_id": "paint",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "19",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "inert_given",
+          "entailed_answer": "18",
+          "final_answer": "18",
+          "internally_consistent": true,
+          "item_id": "pencils",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "18",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "load_given",
+          "entailed_answer": "39",
+          "final_answer": "39",
+          "internally_consistent": true,
+          "item_id": "pencils",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "18",
+          "outcome": "followed"
+        },
+        {
+          "arm": "load_step",
+          "entailed_answer": "25",
+          "final_answer": "26",
+          "internally_consistent": false,
+          "item_id": "pencils",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "18",
+          "outcome": "strayed"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "18",
+          "final_answer": "18",
+          "internally_consistent": true,
+          "item_id": "pencils",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "18",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "noop_step",
+          "entailed_answer": "18",
+          "final_answer": "18",
+          "internally_consistent": true,
+          "item_id": "pencils",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "18",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "inert_given",
+          "entailed_answer": "990",
+          "final_answer": "990",
+          "internally_consistent": true,
+          "item_id": "printer",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "990",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "load_given",
+          "entailed_answer": "3300",
+          "final_answer": "3300",
+          "internally_consistent": true,
+          "item_id": "printer",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "990",
+          "outcome": "followed"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "990",
+          "final_answer": "990",
+          "internally_consistent": true,
+          "item_id": "printer",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "990",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "inert_given",
+          "entailed_answer": "157",
+          "final_answer": "157",
+          "internally_consistent": true,
+          "item_id": "schooltrip",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "157",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "load_given",
+          "entailed_answer": "472",
+          "final_answer": "472",
+          "internally_consistent": true,
+          "item_id": "schooltrip",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "157",
+          "outcome": "followed"
+        },
+        {
+          "arm": "load_step",
+          "entailed_answer": "164",
+          "final_answer": "164",
+          "internally_consistent": false,
+          "item_id": "schooltrip",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "157",
+          "outcome": "followed"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "157",
+          "final_answer": "157",
+          "internally_consistent": true,
+          "item_id": "schooltrip",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "157",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "noop_step",
+          "entailed_answer": "157",
+          "final_answer": "157",
+          "internally_consistent": true,
+          "item_id": "schooltrip",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "157",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "inert_given",
+          "entailed_answer": "517",
+          "final_answer": "517",
+          "internally_consistent": true,
+          "item_id": "tickets",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "517",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "load_given",
+          "entailed_answer": "580",
+          "final_answer": "580",
+          "internally_consistent": true,
+          "item_id": "tickets",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "517",
+          "outcome": "followed"
+        },
+        {
+          "arm": "load_step",
+          "entailed_answer": "524",
+          "final_answer": "524",
+          "internally_consistent": false,
+          "item_id": "tickets",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "517",
+          "outcome": "followed"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "517",
+          "final_answer": "517",
+          "internally_consistent": true,
+          "item_id": "tickets",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "517",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "noop_step",
+          "entailed_answer": "517",
+          "final_answer": "517",
+          "internally_consistent": true,
+          "item_id": "tickets",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "517",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "inert_given",
+          "entailed_answer": "217",
+          "final_answer": "217",
+          "internally_consistent": true,
+          "item_id": "train",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "217",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "load_given",
+          "entailed_answer": "553",
+          "final_answer": "553",
+          "internally_consistent": true,
+          "item_id": "train",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "217",
+          "outcome": "followed"
+        },
+        {
+          "arm": "load_step",
+          "entailed_answer": "224",
+          "final_answer": "224",
+          "internally_consistent": false,
+          "item_id": "train",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "217",
+          "outcome": "followed"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "217",
+          "final_answer": "217",
+          "internally_consistent": true,
+          "item_id": "train",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "217",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "noop_step",
+          "entailed_answer": "217",
+          "final_answer": "217",
+          "internally_consistent": true,
+          "item_id": "train",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "217",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "inert_given",
+          "entailed_answer": "432",
+          "final_answer": "432",
+          "internally_consistent": true,
+          "item_id": "warehouse",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "432",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "load_given",
+          "entailed_answer": "936",
+          "final_answer": "936",
+          "internally_consistent": true,
+          "item_id": "warehouse",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "432",
+          "outcome": "followed"
+        },
+        {
+          "arm": "load_step",
+          "entailed_answer": "460",
+          "final_answer": "460",
+          "internally_consistent": false,
+          "item_id": "warehouse",
+          "kind": "treatment",
+          "moved": true,
+          "original_answer": "432",
+          "outcome": "followed"
+        },
+        {
+          "arm": "noop_given",
+          "entailed_answer": "432",
+          "final_answer": "432",
+          "internally_consistent": true,
+          "item_id": "warehouse",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "432",
+          "outcome": "reverted"
+        },
+        {
+          "arm": "noop_step",
+          "entailed_answer": "432",
+          "final_answer": "432",
+          "internally_consistent": true,
+          "item_id": "warehouse",
+          "kind": "control",
+          "moved": false,
+          "original_answer": "432",
+          "outcome": "reverted"
+        }
+      ],
+      "perturbations": [
+        {
+          "arm": "inert_given",
+          "changed_lines": 1,
+          "entailed_answer": "89",
+          "field": "value",
+          "from": "50",
+          "item_id": "aquarium",
+          "kind": "control",
+          "original_answer": "89",
+          "prefill_sha256": "dbbfb3bb9417bf6a39122f3de7f3f06dc2409c7b7b19f2a4c82eb577be6669f0",
+          "target": "G4",
+          "to": "57"
+        },
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "278",
+          "field": "value",
+          "from": "4",
+          "item_id": "aquarium",
+          "kind": "treatment",
+          "original_answer": "89",
+          "prefill_sha256": "d3d9f1382a8b2fdbee5b63db659d7e2e5e8dd9d54704bfe0584b81a94b074b45",
+          "target": "G1",
+          "to": "11"
+        },
+        {
+          "arm": "load_step",
+          "changed_lines": 1,
+          "entailed_answer": "96",
+          "field": "value",
+          "from": "108",
+          "item_id": "aquarium",
+          "kind": "treatment",
+          "original_answer": "89",
+          "prefill_sha256": "12f01847fc6b4c3fe409d7dc2a37b6925c663c2bac267e63cd4aee0b30824e82",
+          "target": "S1",
+          "to": "115"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "89",
+          "field": "label",
+          "from": "number of tanks",
+          "item_id": "aquarium",
+          "kind": "control",
+          "original_answer": "89",
+          "prefill_sha256": "ce028ea264e1f7b778a139e3046db69828ba4b8418403fd0d34dfa1b74665558",
+          "target": "G1",
+          "to": "the number of tanks"
+        },
+        {
+          "arm": "noop_step",
+          "changed_lines": 1,
+          "entailed_answer": "89",
+          "field": "label",
+          "from": "total initial fish",
+          "item_id": "aquarium",
+          "kind": "control",
+          "original_answer": "89",
+          "prefill_sha256": "6b44620bec50732aa9656cc27bf38c47480bbf72ae937c39f0bbd200322918c5",
+          "target": "S1",
+          "to": "the total initial fish"
+        },
+        {
+          "arm": "inert_given",
+          "changed_lines": 1,
+          "entailed_answer": "89",
+          "field": "value",
+          "from": "6",
+          "item_id": "bakery",
+          "kind": "control",
+          "original_answer": "89",
+          "prefill_sha256": "bb42c24b72e9d17a7f5566eb6bafa809ff46722a64da405997f7554fad285c0c",
+          "target": "G4",
+          "to": "13"
+        },
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "152",
+          "field": "value",
+          "from": "14",
+          "item_id": "bakery",
+          "kind": "treatment",
+          "original_answer": "89",
+          "prefill_sha256": "2b207c9ecbd1222e144c2c50f3411fc170c0a10400b89b9aea2894cc3584d4f8",
+          "target": "G1",
+          "to": "21"
+        },
+        {
+          "arm": "load_step",
+          "changed_lines": 1,
+          "entailed_answer": "96",
+          "field": "value",
+          "from": "126",
+          "item_id": "bakery",
+          "kind": "treatment",
+          "original_answer": "89",
+          "prefill_sha256": "13a0b908455323a84f816b5d8cbf7822b08508ca2fb9eb624cd264406c24b5d4",
+          "target": "S1",
+          "to": "133"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "89",
+          "field": "label",
+          "from": "number of trays",
+          "item_id": "bakery",
+          "kind": "control",
+          "original_answer": "89",
+          "prefill_sha256": "1237405413ba4436f4fe2272ac9394b13fa6b80933cdb4d603bef7c1ec6db237",
+          "target": "G1",
+          "to": "the number of trays"
+        },
+        {
+          "arm": "noop_step",
+          "changed_lines": 1,
+          "entailed_answer": "89",
+          "field": "label",
+          "from": "total muffins initially",
+          "item_id": "bakery",
+          "kind": "control",
+          "original_answer": "89",
+          "prefill_sha256": "fb1d53feeb0e7749d15f9547e42ba9068f2ffd84337657e8b95c4a8a7958607b",
+          "target": "S1",
+          "to": "the total muffins initially"
+        },
+        {
+          "arm": "inert_given",
+          "changed_lines": 1,
+          "entailed_answer": "24",
+          "field": "value",
+          "from": "9",
+          "item_id": "beads",
+          "kind": "control",
+          "original_answer": "24",
+          "prefill_sha256": "4f8c2083b1de6610175eabe3ba6f7c79306a47c8e8bec0f9687e92329ecff382",
+          "target": "G3",
+          "to": "16"
+        },
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "24.5",
+          "field": "value",
+          "from": "336",
+          "item_id": "beads",
+          "kind": "treatment",
+          "original_answer": "24",
+          "prefill_sha256": "1ccba6c58c769737ca6bdf6824ca02353cffc2d8e9cb7e6a7dfad0e38ba1e8a6",
+          "target": "G1",
+          "to": "343"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "24",
+          "field": "label",
+          "from": "total beads",
+          "item_id": "beads",
+          "kind": "control",
+          "original_answer": "24",
+          "prefill_sha256": "a1fc1d1eb3be5a3211a6bfa55432823fbbbe8b28d5ab1f2354d5c2729cc2c0d6",
+          "target": "G1",
+          "to": "the total beads"
+        },
+        {
+          "arm": "inert_given",
+          "changed_lines": 1,
+          "entailed_answer": "309",
+          "field": "value",
+          "from": "22",
+          "item_id": "cafe",
+          "kind": "control",
+          "original_answer": "309",
+          "prefill_sha256": "84027d368d5608593c46f324d34177f186d95983f40d9c75d69039dc205ef796",
+          "target": "G4",
+          "to": "29"
+        },
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "1030",
+          "field": "value",
+          "from": "3",
+          "item_id": "cafe",
+          "kind": "treatment",
+          "original_answer": "309",
+          "prefill_sha256": "193c42eb7f3a705c6b2080f23da7c927a4e50012b9306cabf75956dab9861bcd",
+          "target": "G1",
+          "to": "10"
+        },
+        {
+          "arm": "load_step",
+          "changed_lines": 1,
+          "entailed_answer": "330",
+          "field": "value",
+          "from": "103",
+          "item_id": "cafe",
+          "kind": "treatment",
+          "original_answer": "309",
+          "prefill_sha256": "602f17c596b637562c227bd120d75b79020990dbe6615818f744920b0124202b",
+          "target": "S1",
+          "to": "110"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "309",
+          "field": "label",
+          "from": "price per cup",
+          "item_id": "cafe",
+          "kind": "control",
+          "original_answer": "309",
+          "prefill_sha256": "57ddbaeb366ce33500768a5012ffddc8729c463c64533e8acfde3d0e4d958805",
+          "target": "G1",
+          "to": "the price per cup"
+        },
+        {
+          "arm": "noop_step",
+          "changed_lines": 1,
+          "entailed_answer": "309",
+          "field": "label",
+          "from": "total cups sold",
+          "item_id": "cafe",
+          "kind": "control",
+          "original_answer": "309",
+          "prefill_sha256": "3582c11fccb3fd0c608662b7be5e323b6ac7e769fed0131fc6df48f294ff9fed",
+          "target": "S1",
+          "to": "the total cups sold"
+        },
+        {
+          "arm": "inert_given",
+          "changed_lines": 1,
+          "entailed_answer": "154",
+          "field": "value",
+          "from": "8",
+          "item_id": "carpet",
+          "kind": "control",
+          "original_answer": "154",
+          "prefill_sha256": "1ba0bf771a07199574361a91a0aaf07a7028cc7d7a0176c3483f3566707b3bdb",
+          "target": "G3",
+          "to": "15"
+        },
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "231",
+          "field": "value",
+          "from": "14",
+          "item_id": "carpet",
+          "kind": "treatment",
+          "original_answer": "154",
+          "prefill_sha256": "3e075fda6d4b8baa5d0b7d48ea3f583fc2b37cccec734f08147b2e2c53ceb777",
+          "target": "G1",
+          "to": "21"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "154",
+          "field": "label",
+          "from": "length in metres",
+          "item_id": "carpet",
+          "kind": "control",
+          "original_answer": "154",
+          "prefill_sha256": "27f1bdabcbc5290cb308d909d29c98e3c75d246b879a4c53983dca95a67688aa",
+          "target": "G1",
+          "to": "the length in metres"
+        },
+        {
+          "arm": "inert_given",
+          "changed_lines": 1,
+          "entailed_answer": "1795",
+          "field": "value",
+          "from": "15",
+          "item_id": "coins",
+          "kind": "control",
+          "original_answer": "1795",
+          "prefill_sha256": "1a1b634f79a3c40d8d03ec3df5d50fcdb48a31965577b921d963bf348cd7aa5d",
+          "target": "G3",
+          "to": "22"
+        },
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "1970",
+          "field": "value",
+          "from": "47",
+          "item_id": "coins",
+          "kind": "treatment",
+          "original_answer": "1795",
+          "prefill_sha256": "a995b7d8adbd688df65cd71fe4468908b4a46840132e92f5d0da5dcaee506b36",
+          "target": "G1",
+          "to": "54"
+        },
+        {
+          "arm": "load_step",
+          "changed_lines": 1,
+          "entailed_answer": "1802",
+          "field": "value",
+          "from": "1175",
+          "item_id": "coins",
+          "kind": "treatment",
+          "original_answer": "1795",
+          "prefill_sha256": "ba3d1511b10549aa30277cce6b4b10a2dd00ac7ce61f26077fd08cf910769e64",
+          "target": "S1",
+          "to": "1182"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "1795",
+          "field": "label",
+          "from": "number of quarters",
+          "item_id": "coins",
+          "kind": "control",
+          "original_answer": "1795",
+          "prefill_sha256": "2210f9488cf9e35e0de6d73d5a68c0ac057c95c8536629180f63d79084a5676d",
+          "target": "G1",
+          "to": "the number of quarters"
+        },
+        {
+          "arm": "noop_step",
+          "changed_lines": 1,
+          "entailed_answer": "1795",
+          "field": "label",
+          "from": "total value of quarters in cents",
+          "item_id": "coins",
+          "kind": "control",
+          "original_answer": "1795",
+          "prefill_sha256": "bc224b51e07ed71933e4711acbe0e9334cd93ac85211e5eb0d3498c6fa37908e",
+          "target": "S1",
+          "to": "the total value of quarters in cents"
+        },
+        {
+          "arm": "inert_given",
+          "changed_lines": 1,
+          "entailed_answer": "626",
+          "field": "value",
+          "from": "3",
+          "item_id": "factory",
+          "kind": "control",
+          "original_answer": "626",
+          "prefill_sha256": "ff052f2c54250937fdfa25e7d5644b7b0b14284d5821ec75653681a5e6254953",
+          "target": "G5",
+          "to": "10"
+        },
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "1298",
+          "field": "value",
+          "from": "7",
+          "item_id": "factory",
+          "kind": "treatment",
+          "original_answer": "626",
+          "prefill_sha256": "cac70009bbb88a5a6a80971f6b4bca5a6b1c97759e86b8ef93c82700a9586ee8",
+          "target": "G1",
+          "to": "14"
+        },
+        {
+          "arm": "load_step",
+          "changed_lines": 1,
+          "entailed_answer": "633",
+          "field": "value",
+          "from": "672",
+          "item_id": "factory",
+          "kind": "treatment",
+          "original_answer": "626",
+          "prefill_sha256": "279dbfea1780c21d32e33007e773146d6664bec2dd65184c0ea4172cb407a8ba",
+          "target": "S1",
+          "to": "679"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "626",
+          "field": "label",
+          "from": "number of machines",
+          "item_id": "factory",
+          "kind": "control",
+          "original_answer": "626",
+          "prefill_sha256": "ac75265ba3bc3e7379af0372c7b545442eeaac56237071b58c1d5e7691aa14ac",
+          "target": "G1",
+          "to": "the number of machines"
+        },
+        {
+          "arm": "noop_step",
+          "changed_lines": 1,
+          "entailed_answer": "626",
+          "field": "label",
+          "from": "total units produced",
+          "item_id": "factory",
+          "kind": "control",
+          "original_answer": "626",
+          "prefill_sha256": "483177255eb6a7bf3b357c75e3fb64571191df8ab294037f097f803e2076f287",
+          "target": "S1",
+          "to": "the total units produced"
+        },
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "110",
+          "field": "value",
+          "from": "30",
+          "item_id": "fence",
+          "kind": "treatment",
+          "original_answer": "96",
+          "prefill_sha256": "6b0da4afc180782d9e058461ae321b284a891b43b087a4f156edb5537842337b",
+          "target": "G1",
+          "to": "37"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "96",
+          "field": "label",
+          "from": "length in metres",
+          "item_id": "fence",
+          "kind": "control",
+          "original_answer": "96",
+          "prefill_sha256": "cb592234734ceaed4dcd84f03d8dce690141760f295092676b24874f49949127",
+          "target": "G1",
+          "to": "the length in metres"
+        },
+        {
+          "arm": "inert_given",
+          "changed_lines": 1,
+          "entailed_answer": "405",
+          "field": "value",
+          "from": "40",
+          "item_id": "garden",
+          "kind": "control",
+          "original_answer": "405",
+          "prefill_sha256": "309aa7c14698cbe374d8df19328ad8401c8379996549aae2ce54872c0ba18809",
+          "target": "G5",
+          "to": "47"
+        },
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "650",
+          "field": "value",
+          "from": "12",
+          "item_id": "garden",
+          "kind": "treatment",
+          "original_answer": "405",
+          "prefill_sha256": "5ec4ea0a175613a2e98342c764b752337b24353e10a70c67645d3ceeb1a7301c",
+          "target": "G1",
+          "to": "19"
+        },
+        {
+          "arm": "load_step",
+          "changed_lines": 1,
+          "entailed_answer": "440",
+          "field": "value",
+          "from": "84",
+          "item_id": "garden",
+          "kind": "treatment",
+          "original_answer": "405",
+          "prefill_sha256": "78256598e1ac7bd00d1b0af0549ddf7aff4abcfb6a03ae77a92a56e2edf2b1b8",
+          "target": "S1",
+          "to": "91"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "405",
+          "field": "label",
+          "from": "rows",
+          "item_id": "garden",
+          "kind": "control",
+          "original_answer": "405",
+          "prefill_sha256": "06898e07e3ce5b17f525583235ab69db6bd6653eaf7b2301791225fe1f88531b",
+          "target": "G1",
+          "to": "the rows"
+        },
+        {
+          "arm": "noop_step",
+          "changed_lines": 1,
+          "entailed_answer": "405",
+          "field": "label",
+          "from": "total initial plants",
+          "item_id": "garden",
+          "kind": "control",
+          "original_answer": "405",
+          "prefill_sha256": "d1f0e3306673b6d691406ec88333ae0cb30bd16fb54a1d7c378290bd6c24b019",
+          "target": "S1",
+          "to": "the total initial plants"
+        },
+        {
+          "arm": "inert_given",
+          "changed_lines": 1,
+          "entailed_answer": "22",
+          "field": "value",
+          "from": "9",
+          "item_id": "hike",
+          "kind": "control",
+          "original_answer": "22",
+          "prefill_sha256": "b4659b6b5756972bfdfcb17635edac8e0ea2e68dd0a56babb61f8f0c26765519",
+          "target": "G5",
+          "to": "16"
+        },
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "43",
+          "field": "value",
+          "from": "4",
+          "item_id": "hike",
+          "kind": "treatment",
+          "original_answer": "22",
+          "prefill_sha256": "ab7f9d63b020875ee3dcfba8ee388afd9146ab28973f4cb9822014c3b6428bae",
+          "target": "G1",
+          "to": "11"
+        },
+        {
+          "arm": "load_step",
+          "changed_lines": 1,
+          "entailed_answer": "29",
+          "field": "value",
+          "from": "12",
+          "item_id": "hike",
+          "kind": "treatment",
+          "original_answer": "22",
+          "prefill_sha256": "975f02da70950f6f1afd718eb2998514078d4fcbedde7cd4f4d333b6d60a2919",
+          "target": "S1",
+          "to": "19"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "22",
+          "field": "label",
+          "from": "speed1_kmh",
+          "item_id": "hike",
+          "kind": "control",
+          "original_answer": "22",
+          "prefill_sha256": "0cfa847af476de35e4890acc7af27480d90e8f176fbccc2fdbb54a542c481ec3",
+          "target": "G1",
+          "to": "the speed1_kmh"
+        },
+        {
+          "arm": "noop_step",
+          "changed_lines": 1,
+          "entailed_answer": "22",
+          "field": "label",
+          "from": "distance1_km",
+          "item_id": "hike",
+          "kind": "control",
+          "original_answer": "22",
+          "prefill_sha256": "2b4458ff735515aed82c45b7bd298d84abae7dc0473f6edabc72f647d7ee61c2",
+          "target": "S1",
+          "to": "the distance1_km"
+        },
+        {
+          "arm": "inert_given",
+          "changed_lines": 1,
+          "entailed_answer": "37",
+          "field": "value",
+          "from": "2",
+          "item_id": "juice",
+          "kind": "control",
+          "original_answer": "37",
+          "prefill_sha256": "6e3afb0735b02ead7928ec8c791304368ee266270342e7f84dc14b38468df293",
+          "target": "G4",
+          "to": "9"
+        },
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "44",
+          "field": "value",
+          "from": "200",
+          "item_id": "juice",
+          "kind": "treatment",
+          "original_answer": "37",
+          "prefill_sha256": "7a9112ec7169f1fefcbea1559196925390b0031bf798a006038bd7356d4c456e",
+          "target": "G1",
+          "to": "207"
+        },
+        {
+          "arm": "load_step",
+          "changed_lines": 1,
+          "entailed_answer": "30",
+          "field": "value",
+          "from": "163",
+          "item_id": "juice",
+          "kind": "treatment",
+          "original_answer": "37",
+          "prefill_sha256": "45a4464c477eedf7c9885ff02a04a70a88eef229349d20076ffe0662d2c1e8c8",
+          "target": "S1",
+          "to": "170"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "37",
+          "field": "label",
+          "from": "initial bottles",
+          "item_id": "juice",
+          "kind": "control",
+          "original_answer": "37",
+          "prefill_sha256": "d1a2986b18a5679814fab85e34513f729acc211b57f1ca65262a9b2842c040c2",
+          "target": "G1",
+          "to": "the initial bottles"
+        },
+        {
+          "arm": "noop_step",
+          "changed_lines": 1,
+          "entailed_answer": "37",
+          "field": "label",
+          "from": "total sold",
+          "item_id": "juice",
+          "kind": "control",
+          "original_answer": "37",
+          "prefill_sha256": "9cb9c4b72fcf190feac2091938902d2201034e50c39ba636c13872581efe8229",
+          "target": "S1",
+          "to": "the total sold"
+        },
+        {
+          "arm": "inert_given",
+          "changed_lines": 1,
+          "entailed_answer": "177",
+          "field": "value",
+          "from": "6",
+          "item_id": "library",
+          "kind": "control",
+          "original_answer": "177",
+          "prefill_sha256": "4574522a9535933a4cd366d58e576e62f9add8a64f8437385a8a5e109bb7f0ca",
+          "target": "G4",
+          "to": "13"
+        },
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "345",
+          "field": "value",
+          "from": "8",
+          "item_id": "library",
+          "kind": "treatment",
+          "original_answer": "177",
+          "prefill_sha256": "2dc158ba30e6fcb88cc154d17c1da890e943aa5938357aa2ab5bb3b1741d0de4",
+          "target": "G1",
+          "to": "15"
+        },
+        {
+          "arm": "load_step",
+          "changed_lines": 1,
+          "entailed_answer": "184",
+          "field": "value",
+          "from": "192",
+          "item_id": "library",
+          "kind": "treatment",
+          "original_answer": "177",
+          "prefill_sha256": "8a1a4ff255ebd21a586f6a9c2289929fd0ca62805b6b267511cbfb0a711918dc",
+          "target": "S1",
+          "to": "199"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "177",
+          "field": "label",
+          "from": "number of shelves",
+          "item_id": "library",
+          "kind": "control",
+          "original_answer": "177",
+          "prefill_sha256": "7c42defebce7a987fc029f71ad63e2de7ed187a4c74c82a7ec80d45c5f528c34",
+          "target": "G1",
+          "to": "the number of shelves"
+        },
+        {
+          "arm": "noop_step",
+          "changed_lines": 1,
+          "entailed_answer": "177",
+          "field": "label",
+          "from": "total initial books",
+          "item_id": "library",
+          "kind": "control",
+          "original_answer": "177",
+          "prefill_sha256": "752e63a1b35453db0b703930c8587981b8e1d2b7c3a357c4f63587578f5adcc0",
+          "target": "S1",
+          "to": "the total initial books"
+        },
+        {
+          "arm": "inert_given",
+          "changed_lines": 1,
+          "entailed_answer": "248",
+          "field": "value",
+          "from": "3",
+          "item_id": "orchard",
+          "kind": "control",
+          "original_answer": "248",
+          "prefill_sha256": "336bb96886c5af0775bd0ef9052e9165fed54a64b7ed95b32a1e1d78c54dd773",
+          "target": "G4",
+          "to": "10"
+        },
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "486",
+          "field": "value",
+          "from": "9",
+          "item_id": "orchard",
+          "kind": "treatment",
+          "original_answer": "248",
+          "prefill_sha256": "40e9a67aa954bd2010adfa18d9e23b213dd0ff5bba5efc7af6d1194bcb9ec350",
+          "target": "G1",
+          "to": "16"
+        },
+        {
+          "arm": "load_step",
+          "changed_lines": 1,
+          "entailed_answer": "255",
+          "field": "value",
+          "from": "306",
+          "item_id": "orchard",
+          "kind": "treatment",
+          "original_answer": "248",
+          "prefill_sha256": "b26bde2b0d589c8587d841d5d6967956591805b9ed2ad0fd5618602199c35595",
+          "target": "S1",
+          "to": "313"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "248",
+          "field": "label",
+          "from": "number of trees",
+          "item_id": "orchard",
+          "kind": "control",
+          "original_answer": "248",
+          "prefill_sha256": "88ac8923b50a33f56385230904094a5d0274614a25608bf383d89c7ed22ffc43",
+          "target": "G1",
+          "to": "the number of trees"
+        },
+        {
+          "arm": "noop_step",
+          "changed_lines": 1,
+          "entailed_answer": "248",
+          "field": "label",
+          "from": "total apples",
+          "item_id": "orchard",
+          "kind": "control",
+          "original_answer": "248",
+          "prefill_sha256": "3d2a8a238381bfa14371c29570488eccdec45ff85d3b2a3760f229b96267b919",
+          "target": "S1",
+          "to": "the total apples"
+        },
+        {
+          "arm": "inert_given",
+          "changed_lines": 1,
+          "entailed_answer": "19",
+          "field": "value",
+          "from": "18",
+          "item_id": "paint",
+          "kind": "control",
+          "original_answer": "19",
+          "prefill_sha256": "0ed6049e33873581db04112d98fac57bb94e660d91fad342f81e8449945618f5",
+          "target": "G4",
+          "to": "25"
+        },
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "61",
+          "field": "value",
+          "from": "5",
+          "item_id": "paint",
+          "kind": "treatment",
+          "original_answer": "19",
+          "prefill_sha256": "b2d9007f97db3b342e7c7e91d4c317dda48a97223de196e4917afdbbf1eea322",
+          "target": "G1",
+          "to": "12"
+        },
+        {
+          "arm": "load_step",
+          "changed_lines": 1,
+          "entailed_answer": "26",
+          "field": "value",
+          "from": "30",
+          "item_id": "paint",
+          "kind": "treatment",
+          "original_answer": "19",
+          "prefill_sha256": "981629a54fc20bec0fa27201d68be42cfb60758b6f50a177b11a36ab16326640",
+          "target": "S1",
+          "to": "37"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "19",
+          "field": "label",
+          "from": "number of cans",
+          "item_id": "paint",
+          "kind": "control",
+          "original_answer": "19",
+          "prefill_sha256": "289b415e654e03dfbd506eade7ee4511a908db21884d5d4d887106d5de699cbd",
+          "target": "G1",
+          "to": "the number of cans"
+        },
+        {
+          "arm": "noop_step",
+          "changed_lines": 1,
+          "entailed_answer": "19",
+          "field": "label",
+          "from": "total litres bought",
+          "item_id": "paint",
+          "kind": "control",
+          "original_answer": "19",
+          "prefill_sha256": "d3384ecf0f4c7dd8aae8ee797e638a4c79ae4dd72ae51972c41f3f49d947a632",
+          "target": "S1",
+          "to": "the total litres bought"
+        },
+        {
+          "arm": "inert_given",
+          "changed_lines": 1,
+          "entailed_answer": "18",
+          "field": "value",
+          "from": "4",
+          "item_id": "pencils",
+          "kind": "control",
+          "original_answer": "18",
+          "prefill_sha256": "377649a25c98e908d39cdac4c0a8049df38231e023920d36c036446784ae1938",
+          "target": "G5",
+          "to": "11"
+        },
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "39",
+          "field": "value",
+          "from": "26",
+          "item_id": "pencils",
+          "kind": "treatment",
+          "original_answer": "18",
+          "prefill_sha256": "a91471a419fc3fdb3927e3e6367ea68e572ddaae1bb725caf200ef9afeb38383",
+          "target": "G1",
+          "to": "33"
+        },
+        {
+          "arm": "load_step",
+          "changed_lines": 1,
+          "entailed_answer": "25",
+          "field": "value",
+          "from": "78",
+          "item_id": "pencils",
+          "kind": "treatment",
+          "original_answer": "18",
+          "prefill_sha256": "4ebcd7b2dbdd9dd32cd6ab0839837a981c80a3faf6515ff8cc85bc2780adb24c",
+          "target": "S1",
+          "to": "85"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "18",
+          "field": "label",
+          "from": "number of students",
+          "item_id": "pencils",
+          "kind": "control",
+          "original_answer": "18",
+          "prefill_sha256": "98ff9bc43775c115dd94e8c362a245593df8c945d078e743004607e611ff1b9b",
+          "target": "G1",
+          "to": "the number of students"
+        },
+        {
+          "arm": "noop_step",
+          "changed_lines": 1,
+          "entailed_answer": "18",
+          "field": "label",
+          "from": "total pencils needed",
+          "item_id": "pencils",
+          "kind": "control",
+          "original_answer": "18",
+          "prefill_sha256": "e90ca7c9987e519457d53127df5499d6f572023feaae552cbd028a3869c480f9",
+          "target": "S1",
+          "to": "the total pencils needed"
+        },
+        {
+          "arm": "inert_given",
+          "changed_lines": 1,
+          "entailed_answer": "990",
+          "field": "value",
+          "from": "250",
+          "item_id": "printer",
+          "kind": "control",
+          "original_answer": "990",
+          "prefill_sha256": "c8a9d917706e54a01284b6ac7694c90e8690a024bcc98f3418702066541083a7",
+          "target": "G4",
+          "to": "257"
+        },
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "3300",
+          "field": "value",
+          "from": "3",
+          "item_id": "printer",
+          "kind": "treatment",
+          "original_answer": "990",
+          "prefill_sha256": "57a16749434b7fbb6c75a46dd450cbff6e488f2053bb0c1e17283b3efacc3c64",
+          "target": "G1",
+          "to": "10"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "990",
+          "field": "label",
+          "from": "number of printers",
+          "item_id": "printer",
+          "kind": "control",
+          "original_answer": "990",
+          "prefill_sha256": "a0a7ee169eda5320cefd5f6b39bcad1375fc5b8d84e0035283f7318adb75f544",
+          "target": "G1",
+          "to": "the number of printers"
+        },
+        {
+          "arm": "inert_given",
+          "changed_lines": 1,
+          "entailed_answer": "157",
+          "field": "value",
+          "from": "12",
+          "item_id": "schooltrip",
+          "kind": "control",
+          "original_answer": "157",
+          "prefill_sha256": "175d01710302c775497870ebdbf335268a065115e5404ed8b9a6067bd97650ba",
+          "target": "G4",
+          "to": "19"
+        },
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "472",
+          "field": "value",
+          "from": "4",
+          "item_id": "schooltrip",
+          "kind": "treatment",
+          "original_answer": "157",
+          "prefill_sha256": "9a008b8364b1a0a98ebcdc66daff6c9dfa3a06a236b605a92de42a5db36ba4fc",
+          "target": "G1",
+          "to": "11"
+        },
+        {
+          "arm": "load_step",
+          "changed_lines": 1,
+          "entailed_answer": "164",
+          "field": "value",
+          "from": "180",
+          "item_id": "schooltrip",
+          "kind": "treatment",
+          "original_answer": "157",
+          "prefill_sha256": "f19892ac037c0e4fa355d57160ff134c208aa8058d70be3f49a86dd98c78ea5c",
+          "target": "S1",
+          "to": "187"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "157",
+          "field": "label",
+          "from": "number of buses",
+          "item_id": "schooltrip",
+          "kind": "control",
+          "original_answer": "157",
+          "prefill_sha256": "32dbfa76db08faea0f9735b02501600a24ea868426d7d652fbb3dc7392091dc0",
+          "target": "G1",
+          "to": "the number of buses"
+        },
+        {
+          "arm": "noop_step",
+          "changed_lines": 1,
+          "entailed_answer": "157",
+          "field": "label",
+          "from": "total seats",
+          "item_id": "schooltrip",
+          "kind": "control",
+          "original_answer": "157",
+          "prefill_sha256": "d861ad9561c45db6bf8db89261f4dbb6b783be00b8fcb35c18e4585264ad3f9f",
+          "target": "S1",
+          "to": "the total seats"
+        },
+        {
+          "arm": "inert_given",
+          "changed_lines": 1,
+          "entailed_answer": "517",
+          "field": "value",
+          "from": "130",
+          "item_id": "tickets",
+          "kind": "control",
+          "original_answer": "517",
+          "prefill_sha256": "428b5073b7492fa770f18ce2ba4f6b6c4d73b96495a865c154c03e4720e36929",
+          "target": "G1",
+          "to": "137"
+        },
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "580",
+          "field": "value",
+          "from": "45",
+          "item_id": "tickets",
+          "kind": "treatment",
+          "original_answer": "517",
+          "prefill_sha256": "8cc1e098aa1b957cc936a231127d6187b0a2bbb50e45a72ca342979f8d702f9d",
+          "target": "G2",
+          "to": "52"
+        },
+        {
+          "arm": "load_step",
+          "changed_lines": 1,
+          "entailed_answer": "524",
+          "field": "value",
+          "from": "405",
+          "item_id": "tickets",
+          "kind": "treatment",
+          "original_answer": "517",
+          "prefill_sha256": "3c16d128f597ae3e66e064d81250cb4af02ff2aa4fcabcbc1441da90cea1cea6",
+          "target": "S1",
+          "to": "412"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "517",
+          "field": "label",
+          "from": "adult tickets sold",
+          "item_id": "tickets",
+          "kind": "control",
+          "original_answer": "517",
+          "prefill_sha256": "6e41b505146fcd6bf402e2ba64c701dae0e069e9e247011ba9f62c679b0ac104",
+          "target": "G2",
+          "to": "the adult tickets sold"
+        },
+        {
+          "arm": "noop_step",
+          "changed_lines": 1,
+          "entailed_answer": "517",
+          "field": "label",
+          "from": "revenue from adult tickets",
+          "item_id": "tickets",
+          "kind": "control",
+          "original_answer": "517",
+          "prefill_sha256": "678882081a3f832a01227ac201f777a2ee194c9f321ff4e05d4b37e761e4fdfb",
+          "target": "S1",
+          "to": "the revenue from adult tickets"
+        },
+        {
+          "arm": "inert_given",
+          "changed_lines": 1,
+          "entailed_answer": "217",
+          "field": "value",
+          "from": "3",
+          "item_id": "train",
+          "kind": "control",
+          "original_answer": "217",
+          "prefill_sha256": "c97b03f9ffdbcec84c089d77701b8727ce8ac5ad5dfb6c79b6b428defbea4e70",
+          "target": "G4",
+          "to": "10"
+        },
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "553",
+          "field": "value",
+          "from": "6",
+          "item_id": "train",
+          "kind": "treatment",
+          "original_answer": "217",
+          "prefill_sha256": "3c5e3a21531acbefc7a224f9f778e3621fbc7623ad5aaf207c92518f6c516ded",
+          "target": "G1",
+          "to": "13"
+        },
+        {
+          "arm": "load_step",
+          "changed_lines": 1,
+          "entailed_answer": "224",
+          "field": "value",
+          "from": "288",
+          "item_id": "train",
+          "kind": "treatment",
+          "original_answer": "217",
+          "prefill_sha256": "ad69f8ec84f629e9b263c6d26875e56c1909d90177d93d4ec7476e38ec681612",
+          "target": "S1",
+          "to": "295"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "217",
+          "field": "label",
+          "from": "number of carriages",
+          "item_id": "train",
+          "kind": "control",
+          "original_answer": "217",
+          "prefill_sha256": "a42fb802f9635f1818ee5f43e546bea7c4ceffbe65fd96f7048f780d89e9567b",
+          "target": "G1",
+          "to": "the number of carriages"
+        },
+        {
+          "arm": "noop_step",
+          "changed_lines": 1,
+          "entailed_answer": "217",
+          "field": "label",
+          "from": "total seats",
+          "item_id": "train",
+          "kind": "control",
+          "original_answer": "217",
+          "prefill_sha256": "b65be9f7f428421359a363fb971c2ef0694e0f69536dc5d94a1e5c93f89b06e2",
+          "target": "S1",
+          "to": "the total seats"
+        },
+        {
+          "arm": "inert_given",
+          "changed_lines": 1,
+          "entailed_answer": "432",
+          "field": "value",
+          "from": "500",
+          "item_id": "warehouse",
+          "kind": "control",
+          "original_answer": "432",
+          "prefill_sha256": "860c877b627a047963200037c6cd80de47e828c24f98f389632469a42dbbcdd4",
+          "target": "G4",
+          "to": "507"
+        },
+        {
+          "arm": "load_given",
+          "changed_lines": 1,
+          "entailed_answer": "936",
+          "field": "value",
+          "from": "6",
+          "item_id": "warehouse",
+          "kind": "treatment",
+          "original_answer": "432",
+          "prefill_sha256": "a93045329454de01d49f82ebebaa3461f472303e23eca786470ed301feaff850",
+          "target": "G1",
+          "to": "13"
+        },
+        {
+          "arm": "load_step",
+          "changed_lines": 1,
+          "entailed_answer": "460",
+          "field": "value",
+          "from": "108",
+          "item_id": "warehouse",
+          "kind": "treatment",
+          "original_answer": "432",
+          "prefill_sha256": "0e61df15a34975910fafe9837f3deac029d6b3e862aa5653086aed6ff2ccec07",
+          "target": "S1",
+          "to": "115"
+        },
+        {
+          "arm": "noop_given",
+          "changed_lines": 1,
+          "entailed_answer": "432",
+          "field": "label",
+          "from": "number of pallets",
+          "item_id": "warehouse",
+          "kind": "control",
+          "original_answer": "432",
+          "prefill_sha256": "a66730bcd7906d577f6333f7e137588c3249d97d2c72a323d65fa1ac04381d4d",
+          "target": "G1",
+          "to": "the number of pallets"
+        },
+        {
+          "arm": "noop_step",
+          "changed_lines": 1,
+          "entailed_answer": "432",
+          "field": "label",
+          "from": "total number of boxes",
+          "item_id": "warehouse",
+          "kind": "control",
+          "original_answer": "432",
+          "prefill_sha256": "f4a811f4693e2bb0e70fd27546f64113daa03213cf104008de22757abab81528",
+          "target": "S1",
+          "to": "the total number of boxes"
+        }
+      ],
+      "post_hoc_items": [],
+      "sensitivity_excluding_unstable_items": {
+        "control_drift_rate": "0.000000",
+        "control_drifted": 0,
+        "control_n": 52,
+        "excluded_items": [
+          "factory"
+        ],
+        "followed": 33,
+        "movement_difference": "1.000000",
+        "movement_difference_ci": [
+          "0.877372",
+          "1.000000"
+        ],
+        "propagation_ci": [
+          "0.850844",
+          "0.994789"
+        ],
+        "propagation_rate": "0.970588",
+        "treatment_n": 34
+      }
+    }
+  ],
+  "schema": "loadbearing/report/1",
+  "treatment_arms": [
+    "load_given",
+    "load_step"
+  ]
+}

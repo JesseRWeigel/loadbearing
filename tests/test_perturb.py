@@ -95,14 +95,25 @@ class SurgicalTest(unittest.TestCase):
         tr = trace.parse(BAKERY)
         base = "\n".join(tr.lines[:4])
         moved = base.replace("G2 = 9", "G2 = 8")
-        with self.assertRaises(perturb.PerturbationError):
+        with self.assertRaisesRegex(perturb.PerturbationError, "outside the targeted field|only line 0"):
             perturb.check_surgical(tr, base, moved, 0, tr.by_name()["G1"].value_span)
+
+    def test_an_edit_inside_the_right_line_but_the_wrong_field_is_rejected(self):
+        # The line count is right and only one line changed, so only the span
+        # check can catch this one.
+        tr = trace.parse(BAKERY)
+        base = "\n".join(tr.lines[:4])
+        relabelled = base.replace("; number of trays", "; count of trays")
+        with self.assertRaisesRegex(perturb.PerturbationError, "outside the targeted field"):
+            perturb.check_surgical(tr, base, relabelled, 0, tr.by_name()["G1"].value_span)
 
     def test_a_two_line_edit_is_rejected(self):
         tr = trace.parse(BAKERY)
         base = "\n".join(tr.lines[:4])
         both = base.replace("14", "21").replace("G2 = 9", "G2 = 8")
-        with self.assertRaises(perturb.PerturbationError):
+        # Only the changed line count distinguishes this from a legal edit to G1,
+        # so the assertion names that failure rather than accepting any error.
+        with self.assertRaisesRegex(perturb.PerturbationError, "expected only line 0 to change"):
             perturb.check_surgical(tr, base, both, 0, tr.by_name()["G1"].value_span)
 
     def test_an_identical_prefill_is_rejected(self):

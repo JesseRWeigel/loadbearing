@@ -90,6 +90,11 @@ step "privacy scan with planted positive controls"
 python3 scripts/privacy_scan.py
 record $? "no credential shaped or personal strings in tracked files"
 
+step "sabotage harness under the three gate rule, with a null control"
+python3 scripts/sabotage.py 2>&1 | tail -n 4
+SAB_RC=${PIPESTATUS[0]}
+record $SAB_RC "every sabotage applied, moved the fingerprint and was caught"
+
 step "README carries the real status of this script"
 python3 - <<'PY'
 import pathlib, re, sys

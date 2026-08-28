@@ -188,6 +188,25 @@ def read_trace(text):
         raise Bad("ANSWER points nowhere")
     if not exprs:
         raise Bad("no steps")
+    if not any(name.startswith("G") for name in order):
+        raise Bad("no givens")
+
+    # Every GIVEN must precede every STEP. The rule matters because the given
+    # arms cut the trace after the last GIVEN line, and a GIVEN sitting below a
+    # step would put part of the model's own reasoning inside the prefill, which
+    # is a different experiment. Checked here by comparing positions in the
+    # collected order rather than by tracking a flag while reading, so the two
+    # implementations of the rule share nothing but the rule.
+    positions = {name: i for i, name in enumerate(order)}
+    given_positions = [i for name, i in positions.items() if name.startswith("G")]
+    step_positions = [i for name, i in positions.items() if name.startswith("S")]
+    if max(given_positions) > min(step_positions):
+        raise Bad("a GIVEN line appears after a STEP line")
+
+    for name, expr in exprs.items():
+        for ref in TOKEN_RE.findall(expr):
+            if re.fullmatch(r"[GS]\d+", ref) and positions.get(ref, len(order)) >= positions[name]:
+                raise Bad(f"{name} refers forward to {ref}")
     return order, values, exprs, answer
 
 

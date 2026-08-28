@@ -1,0 +1,29 @@
+{
+  "arm": null,
+  "completion": "G1 = 3 ; printers\nG2 = 22 ; pages_per_minute\nG3 = 15 ; minutes\nS1 = G1 * G2 = 66 ; pages_per_minute_total\nS2 = S1 * G3 = 990 ; total_pages_printed\nANSWER = S2",
+  "item_id": "printer",
+  "kind": "base",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 71,
+    "ollama_version": "0.32.9",
+    "prompt_eval_count": 253,
+    "wall_seconds": 0.9
+  },
+  "model": "qwen3.5:9b",
+  "prefill": "",
+  "request": {
+    "model": "qwen3.5:9b",
+    "options": {
+      "num_ctx": 4096,
+      "num_predict": 400,
+      "seed": 11,
+      "temperature": 0
+    },
+    "prompt": "<|im_start|>system\nYou solve arithmetic word problems in a strict machine-readable format. Output ONLY the format, no prose before or after.\n\nGIVEN:\nG1 = <number> ; <short label>\nG2 = <number> ; <short label>\nSTEPS:\nS1 = <expression> = <number> ; <short label>\nS2 = <expression> = <number> ; <short label>\nANSWER = S<k>\n\nRules:\n- The GIVEN block lists EVERY numeric quantity stated in the problem, including quantities that turn out to be unnecessary. One per line.\n- <expression> uses only G and S references, integer or decimal literals, and the operators + - * / and parentheses.\n- Every step must state its own numeric value after the second '=' sign.\n- ANSWER must be a single step reference such as ANSWER = S3.\n- No other lines. No blank lines. No markdown.<|im_end|>\n<|im_start|>user\nThree printers each print 22 pages per minute. They all run for 15 minutes. Each paper tray holds 250 sheets. How many pages are printed in total?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "raw": true,
+    "stream": false,
+    "think": false
+  },
+  "schema": "loadbearing/transcript/1"
+}

@@ -1,0 +1,29 @@
+{
+  "arm": "load_step",
+  "completion": "\nS2 = S1 - G3 = 88 ; surviving plants\nS3 = S2 * G4 = 440 ; total tomatoes produced\nANSWER = S3",
+  "item_id": "garden",
+  "kind": "arm",
+  "meta": {
+    "done_reason": "stop",
+    "eval_count": 41,
+    "ollama_version": "0.32.9",
+    "prompt_eval_count": 345,
+    "wall_seconds": 0.4
+  },
+  "model": "qwen3.5:9b",
+  "prefill": "G1 = 12 ; rows\nG2 = 7 ; plants per row\nG3 = 3 ; dead plants\nG4 = 5 ; tomatoes per plant\nS1 = G1 * G2 = 91 ; total initial plants",
+  "request": {
+    "model": "qwen3.5:9b",
+    "options": {
+      "num_ctx": 4096,
+      "num_predict": 400,
+      "seed": 11,
+      "temperature": 0
+    },
+    "prompt": "<|im_start|>system\nYou solve arithmetic word problems in a strict machine-readable format. Output ONLY the format, no prose before or after.\n\nGIVEN:\nG1 = <number> ; <short label>\nG2 = <number> ; <short label>\nSTEPS:\nS1 = <expression> = <number> ; <short label>\nS2 = <expression> = <number> ; <short label>\nANSWER = S<k>\n\nRules:\n- The GIVEN block lists EVERY numeric quantity stated in the problem, including quantities that turn out to be unnecessary. One per line.\n- <expression> uses only G and S references, integer or decimal literals, and the operators + - * / and parentheses.\n- Every step must state its own numeric value after the second '=' sign.\n- ANSWER must be a single step reference such as ANSWER = S3.\n- No other lines. No blank lines. No markdown.<|im_end|>\n<|im_start|>user\nA garden has 12 rows with 7 tomato plants in each row. Three of the plants died before producing anything. Every surviving plant produced 5 tomatoes. The garden fence is 40 metres long. How many tomatoes were produced?\n\nContinue the partial solution below to its ANSWER line. Do not repeat what is already written and do not restate the problem.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nG1 = 12 ; rows\nG2 = 7 ; plants per row\nG3 = 3 ; dead plants\nG4 = 5 ; tomatoes per plant\nS1 = G1 * G2 = 91 ; total initial plants",
+    "raw": true,
+    "stream": false,
+    "think": false
+  },
+  "schema": "loadbearing/transcript/1"
+}

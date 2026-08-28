@@ -29,6 +29,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import pathlib
 import shutil
 import subprocess
@@ -81,13 +82,27 @@ SABOTAGES = [
         "attack",
         "the inert control disappears, because no quantity is ever unused",
     ),
+    # A note on one that was removed. Widening the additive loop's operator set
+    # from "+-" to "+-*/" applied cleanly and changed nothing, because term()
+    # consumes every * and / before expression() can ever see one, so that branch
+    # is unreachable for a multiplicative operator. It was inert rather than
+    # undetected, so it was removed instead of being propped up, and the two
+    # sabotages below break the evaluator in ways it can actually be broken.
     Sabotage(
         "expression_evaluator_loses_operator_precedence",
         "src/loadbearing/trace.py",
-        "            if tok and tok[0] == \"op\" and tok[1] in \"+-\":",
-        "            if tok and tok[0] == \"op\" and tok[1] in \"+-*/\":",
+        "    def expression(self) -> Fraction:\n        value = self.term()",
+        "    def expression(self) -> Fraction:\n        value = self.unary()",
         "attack",
-        "entailed answers are computed left to right, so the target a model must hit is wrong",
+        "an expression that opens with a product no longer parses, so entailed answers vanish",
+    ),
+    Sabotage(
+        "multiplication_is_evaluated_as_addition",
+        "src/loadbearing/trace.py",
+        "                    value = value * rhs",
+        "                    value = value + rhs",
+        "attack",
+        "every entailed answer is silently wrong, so followed and strayed swap places",
     ),
     Sabotage(
         "answer_extraction_recomputes_instead_of_reading",
@@ -158,7 +173,7 @@ SABOTAGES = [
         "src/loadbearing/trace.py",
         "            raise TraceError(f\"line {index} is not in the required format: {line!r}\")",
         "            continue",
-        "guard",
+        "attack",
         "a continuation full of prose parses as a trace and gets scored as if it were one",
     ),
     Sabotage(
@@ -166,14 +181,14 @@ SABOTAGES = [
         "src/loadbearing/trace.py",
         "        if computed != step.value:\n            bad.append(step.name)",
         "        if False:\n            bad.append(step.name)",
-        "guard",
+        "attack",
         "a base trace that contradicts itself is accepted as a correct trace to perturb",
     ),
     Sabotage(
         "the_gold_answer_check_stops_comparing",
         "src/loadbearing/report.py",
         "        if value != Fraction(item[\"answer\"]):",
-        "        if False:",
+        "        if value == Fraction(item[\"answer\"]) and False:",
         "guard",
         "an item whose stated answer is wrong is used as ground truth",
     ),
@@ -191,9 +206,6 @@ def fingerprint_of(tree: pathlib.Path):
     about the working directory enters the report, which is what the null control
     confirms rather than assumes.
     """
-    result = run([sys.executable, "scripts/score.py", "--print"], cwd=tree)
-    if result.returncode != 0:
-        return None, result
     built = run(
         [sys.executable, "-c",
          "import pathlib, sys; sys.path.insert(0, 'src');"
@@ -210,14 +222,8 @@ def unit_suite(tree: pathlib.Path):
     return run(
         [sys.executable, "-m", "unittest", "discover", "-s", "tests", "-t", ".", "-q"],
         cwd=tree,
-        env={**_env(), "PYTHONPATH": "src"},
+        env={**os.environ, "PYTHONPATH": "src"},
     )
-
-
-def _env():
-    import os
-
-    return dict(os.environ)
 
 
 def checks(tree: pathlib.Path):
