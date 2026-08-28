@@ -429,7 +429,7 @@ probes: 12 adjudicated, 0 wrong
   PASS every probe adjudicated as declared
 
 [07] privacy scan with planted positive controls
-tracked files scanned: 240
+tracked files scanned: 241
 positive controls (a planted credential must be found):
   ok    positive_aws_key_with_nul.txt      found aws access key id
   ok    positive_github_token.txt          found github token
