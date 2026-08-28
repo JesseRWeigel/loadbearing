@@ -5,6 +5,13 @@
 *.pem
 *credentials*
 *secret*
+
+# The scaffold rule above silently swallowed fixtures/privacy_controls/
+# negative_prose_about_secrets.txt, so the privacy scan ran with one fewer
+# negative control in a fresh clone than it had in place. The control files are
+# committed deliberately and none of them contains a complete credential.
+!fixtures/privacy_controls/
+!fixtures/privacy_controls/*.txt
 node_modules/
 __pycache__/
 *.pyc

@@ -149,9 +149,30 @@ def _allowed(path: pathlib.Path):
     return set()
 
 
+def untracked_controls(files) -> list:
+    """Control files that exist on disk but are not committed.
+
+    A control that is not tracked is a control that does not exist in a fresh
+    clone, and the scan there runs with fewer controls while reporting the same
+    success. This project shipped exactly that bug: the scaffold .gitignore rule
+    `*secret*` matched negative_prose_about_secrets.txt, so a clone had two
+    negative controls where the working tree had three, and only running verify
+    from a fresh clone showed it.
+    """
+    tracked = {path.resolve() for path in files}
+    return sorted(
+        path.name for path in CONTROLS.glob("*.txt") if path.resolve() not in tracked
+    )
+
+
 def main() -> int:
     files = tracked_files()
     print(f"tracked files scanned: {len(files)}")
+    missing = untracked_controls(files)
+    if missing:
+        print(f"FAIL: control files present on disk but not tracked by git: {missing}")
+        print("      a fresh clone would run this scan with fewer controls and still pass")
+        return 1
     if len(files) < MIN_TRACKED_FILES:
         print(
             f"FAIL: only {len(files)} tracked files, below the floor of {MIN_TRACKED_FILES}. "
